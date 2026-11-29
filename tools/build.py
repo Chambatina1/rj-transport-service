@@ -152,7 +152,7 @@ def stamp_svg(lang):
 # ---------------------------------------------------------------------------
 UI = {
     "en": {
-        "nav": [("towing", "Heavy Towing"), ("freight", "Freight & Contracts"), ("svc-rental", "Crane Rental"), ("areas", "Service Areas"), ("blog", "Blog"), ("contact", "Contact")],
+        "nav": [("towing", "Heavy Towing"), ("freight", "Freight & Contracts"), ("svc-rental", "Wrecker Unit Rental"), ("areas", "Service Areas"), ("blog", "Blog"), ("contact", "Contact")],
         "call": "Call 24/7", "quote": "Get a Quote", "skip": "Skip to content",
         "strip_left": "24-hour heavy towing &amp; dispatch", "strip_right": "Serving Florida &amp; the Southeast since 2004",
         "lang_label": "ES", "lang_title": "Ver en español", "home": "Home",
@@ -161,7 +161,7 @@ UI = {
         "hours": "Open 24 hours, 7 days a week", "directions": "Get directions", "text_us": "Quote",
     },
     "es": {
-        "nav": [("towing", "Grúa Pesada"), ("freight", "Carga y Contratos"), ("svc-rental", "Renta de Grúa"), ("areas", "Áreas de Servicio"), ("blog", "Blog"), ("contact", "Contacto")],
+        "nav": [("towing", "Grúa Pesada"), ("freight", "Carga y Contratos"), ("svc-rental", "Grúa de Quinta Rueda"), ("areas", "Áreas de Servicio"), ("blog", "Blog"), ("contact", "Contacto")],
         "call": "Llame 24/7", "quote": "Cotizar", "skip": "Ir al contenido",
         "strip_left": "Grúa pesada y despacho las 24 horas", "strip_right": "Sirviendo a Florida y el Sureste desde 2004",
         "lang_label": "EN", "lang_title": "View in English", "home": "Inicio",
@@ -188,7 +188,7 @@ def business_schema(lang):
         "legalName": SITE["legal"],
         "url": SITE["domain"] + "/",
         "logo": SITE["domain"] + "/img/logo.png",
-        "image": [SITE["domain"] + "/img/yard-wrecker.jpg", SITE["domain"] + "/img/wrecker.jpg", SITE["domain"] + "/img/orlando-yard.jpg", SITE["domain"] + "/img/tow-semi-front-lift.jpg", SITE["domain"] + "/img/wrecker-road.jpg", SITE["domain"] + "/img/crane-loading-shed.jpg"],
+        "image": [SITE["domain"] + "/img/yard-wrecker.jpg", SITE["domain"] + "/img/wrecker.jpg", SITE["domain"] + "/img/orlando-yard.jpg", SITE["domain"] + "/img/tow-semi-front-lift.jpg", SITE["domain"] + "/img/wrecker-road.jpg", SITE["domain"] + "/img/rental-unit-towing.jpg"],
         "telephone": "+1-407-595-9726",
         "email": SITE["email"],
         "priceRange": "$$",
@@ -208,6 +208,7 @@ def business_schema(lang):
         "makesOffer": [
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Heavy Duty Towing & Recovery", "url": abs_url(url("towing", "en"))}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Freight Trucking & Contract Hauling", "url": abs_url(url("freight", "en"))}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fifth Wheel Wrecker Rental (portable wrecker unit)", "url": abs_url(url("svc-rental", "en"))}},
         ],
     }
 
@@ -382,19 +383,21 @@ SLIDES = [
     ("tow-semi-front-lift", 1024, 768, "tow", "R&J heavy wrecker lifting a damaged semi truck on the road in Orlando", "Grúa pesada de R&J levantando un tractocamión dañado en la carretera en Orlando"),
     ("wrecker-road", 1400, 933, "tow", "R&J heavy-duty wrecker towing a dump truck on a Florida highway", "Grúa pesada de R&J remolcando un camión de volteo en una carretera de Florida"),
     ("tow-wrecker-tractor", 1200, 900, "tow", "R&J heavy wrecker hooking up a semi tractor for towing", "Grúa pesada de R&J enganchando un tractocamión para remolcarlo"),
-    ("crane-loading-shed", 1024, 768, "crane", "Crane on site and a storage shed loaded on a gooseneck trailer, Orlando", "Grúa en el sitio y caseta de almacenamiento cargada en tráiler cuello de ganso, Orlando"),
+    ("crane-loading-shed", 1024, 768, "freight", "Storage shed loaded on a gooseneck trailer for delivery, Orlando", "Caseta de almacenamiento cargada en tráiler cuello de ganso para entrega, Orlando"),
     ("fleet-black-flatbed", 1400, 933, "freight", "R&J black Kenworth tractor pulling a loaded flatbed trailer", "Tractocamión Kenworth negro de R&J con un tráiler de plataforma cargado"),
     ("wrecker-tow", 1400, 933, "tow", "R&J heavy wrecker towing a box truck in Orlando", "Grúa pesada de R&J remolcando un camión de caja en Orlando"),
     ("tow-dump-truck", 900, 1200, "tow", "Dump truck lifted and chained to an R&J wrecker underlift", "Camión de volteo levantado y encadenado a la grúa de R&J"),
-    ("haul-shed-gooseneck", 1024, 768, "crane freight", "Storage shed delivered on a gooseneck trailer pulled by a heavy-duty pickup", "Caseta de almacenamiento transportada en tráiler cuello de ganso con camioneta pesada"),
+    ("haul-shed-gooseneck", 1024, 768, "freight", "Storage shed delivered on a gooseneck trailer pulled by a heavy-duty pickup", "Caseta de almacenamiento transportada en tráiler cuello de ganso con camioneta pesada"),
     ("fleet-purple-van", 1400, 933, "freight", "R&J Kenworth tractor with a dry van trailer", "Tractocamión Kenworth de R&J con tráiler de caja seca"),
-    ("tow-tractor-unit", 1200, 900, "tow", "R&J truck with tow unit moving a semi tractor", "Camión de R&J con equipo de remolque moviendo un tractocamión"),
-    ("haul-shed-strapped", 1024, 768, "crane freight", "Barn-style shed strapped down on a gooseneck flatbed trailer", "Caseta tipo granero amarrada en un tráiler cuello de ganso"),
-    ("cargo-crate", 1400, 933, "freight crane", "Oversized wooden crate secured on a gooseneck flatbed trailer", "Caja de madera sobredimensionada asegurada en un tráiler cuello de ganso"),
+    ("tow-tractor-unit", 1200, 900, "tow rental", "Portable fifth wheel wrecker unit mounted on an R&J semi tractor", "Grúa portátil de quinta rueda montada en un tractocamión de R&J"),
+    ("rental-unit-towing", 1400, 1050, "rental", "Fifth wheel wrecker unit on a Kenworth tractor lifting the front of an old truck to tow it", "Grúa de quinta rueda en un tractocamión Kenworth levantando el frente de un camión antiguo para remolcarlo"),
+    ("rental-unit-closeup", 1200, 800, "rental", "Close-up of the portable wrecker unit coupled to the tractor's fifth wheel, with its lift arm", "Detalle de la unidad portátil de remolque acoplada a la quinta rueda, con su brazo de levantar"),
+    ("haul-shed-strapped", 1024, 768, "freight", "Barn-style shed strapped down on a gooseneck flatbed trailer", "Caseta tipo granero amarrada en un tráiler cuello de ganso"),
+    ("cargo-crate", 1400, 933, "freight", "Oversized wooden crate secured on a gooseneck flatbed trailer", "Caja de madera sobredimensionada asegurada en un tráiler cuello de ganso"),
     ("tow-cabover-truck", 768, 1024, "tow", "R&J wrecker towing an old cabover truck", "Grúa de R&J remolcando un camión antiguo de cabina sobre motor"),
     ("fleet-white-van", 1400, 933, "freight", "White Kenworth tractor with a dry van at a warehouse dock", "Tractocamión Kenworth blanco con tráiler de caja en un almacén"),
     ("tow-classic-pickup", 1200, 900, "tow", "Classic pickup truck being towed by an R&J truck", "Camioneta clásica remolcada por un camión de R&J"),
-    ("cargo-flatbed", 1400, 933, "freight crane", "Event and theme structures strapped on a flatbed trailer", "Estructuras para eventos amarradas en un tráiler de plataforma"),
+    ("cargo-flatbed", 1400, 933, "freight", "Event and theme structures strapped on a flatbed trailer", "Estructuras para eventos amarradas en un tráiler de plataforma"),
     ("tow-wrecker-side", 1024, 768, "tow", "R&J heavy-duty wrecker ready for a recovery", "Grúa pesada de R&J lista para un rescate"),
     ("fleet-kenworth", 1400, 933, "freight", "Kenworth tractor from the R&J fleet at the yard", "Tractocamión Kenworth de la flota de R&J en el patio"),
     ("cargo-trees", 1400, 933, "freight", "Tall decorative structures hauled on a gooseneck trailer", "Estructuras decorativas altas en un tráiler cuello de ganso"),
@@ -410,7 +413,7 @@ SLIDES = [
 
 
 def carousel(lang, cat=None, kicker=None, title=None, sub=None, light=False):
-    """Swipeable photo carousel of real jobs. cat: 'tow', 'freight', 'crane' or None (home mix)."""
+    """Swipeable photo carousel of real jobs. cat: 'tow', 'freight', 'rental' or None (home mix)."""
     t = (lambda en, es: en if lang == "en" else es)
     if cat:
         items = [s for s in SLIDES if cat in s[3].split()]
@@ -428,8 +431,8 @@ def carousel(lang, cat=None, kicker=None, title=None, sub=None, light=False):
             '<figcaption>%s</figcaption></figure>' % (tall, t("slide", "foto"), i + 1, n, name, name, w, name, alt, w, h, alt))
     kicker = kicker or t("Our work", "Nuestros trabajos")
     title = title or t("See our services in action", "Vea nuestros servicios en acción")
-    sub = sub or t("Real photos of R&amp;J tows, recoveries, freight loads and crane jobs. Swipe or use the arrows.",
-                   "Fotos reales de remolques, rescates, cargas y trabajos con grúa de R&amp;J. Deslice o use las flechas.")
+    sub = sub or t("Real photos of R&amp;J tows, recoveries, freight loads and our rental wrecker unit. Swipe or use the arrows.",
+                   "Fotos reales de remolques, rescates, cargas y nuestra grúa de quinta rueda en renta. Deslice o use las flechas.")
     return (
         '<section class="section%s" id="photos"><div class="wrap">'
         '<div class="sec-head"><div><span class="kicker">%s</span><h2>%s</h2></div><p>%s</p></div>'
@@ -544,7 +547,8 @@ def page_hero(lang, crumbs, kicker, h1, lede, img="wrecker", ctas=None):
 
 
 HERO_SIZES = {"wrecker": (1230, 1090), "hero-collage": (1920, 1080), "cargo-crate": (1400, 932), "cargo-trees": (1400, 932),
-              "cargo-flatbed": (1400, 932), "cargo-truck-haul": (1400, 932), "fleet-kenworth": (1400, 932)}
+              "cargo-flatbed": (1400, 932), "cargo-truck-haul": (1400, 932), "fleet-kenworth": (1400, 932),
+              "rental-unit-towing": (1400, 1050)}
 
 
 def hero_img(name, eager=False):
@@ -727,9 +731,9 @@ def page_home(lang):
     </article>
     <article class="division rental">
       <span class="tag">{t('Division 03 · Rental', 'División 03 · Renta')}</span>
-      <h3>{t('Portable Crane Rental', 'Renta de Grúa Portable')}</h3>
-      <p>{t('Rent our portable crane for your lifting and moving jobs in Central Florida.', 'Rente nuestra grúa portable para sus trabajos de levantar y mover en el centro de Florida.')}</p>
-      {checks(t(['With an experienced R&amp;J operator', 'Or without operator', 'Planned jobs booked ahead', 'Contractors, shops &amp; businesses'], ['Con operador de R&amp;J con experiencia', 'O sin operador', 'Trabajos programados con reserva', 'Contratistas, talleres y negocios']))}
+      <h3>{t('Fifth Wheel Wrecker Rental', 'Renta de Grúa de Quinta Rueda')}</h3>
+      <p>{t('Rent our portable wrecker unit. It couples to a semi tractor&#39;s fifth wheel to lift and tow trucks. Not a construction crane.', 'Rente nuestra gruita portátil. Se acopla a la quinta rueda del tractocamión para levantar y remolcar camiones. No es una grúa de construcción.')}</p>
+      {checks(t(['With an experienced R&amp;J operator', 'Or without operator', 'Planned jobs booked ahead', 'Fleets, shops &amp; yards'], ['Con operador de R&amp;J con experiencia', 'O sin operador', 'Trabajos programados con reserva', 'Flotas, talleres y patios']))}
       <div class="ctas">{call_btn(lang, label=t('Check Availability', 'Consultar Disponibilidad'))}<a class="btn btn-ghost" href="{url('svc-rental', lang)}">{t('Rental details', 'Ver renta')}</a></div>
     </article>
   </div>
@@ -1020,6 +1024,46 @@ def page_area(lang, a):
     write(url(key, lang), shell(lang, key, c["title"], c["desc"], body, [svc, breadcrumb_schema(crumbs), faq_schema(c["faqs"])]))
 
 
+RENTAL_STEPS = [
+    ("tow-tractor-unit", 1200, 900,
+     ("The unit", "A portable wrecker unit that couples into the fifth wheel of a semi tractor, the same place a trailer hooks up.",
+      "Portable fifth wheel wrecker unit mounted on an R&J semi tractor"),
+     ("La unidad", "Una gruita portátil que se acopla a la quinta rueda del tractocamión, el mismo lugar donde se engancha un tráiler.",
+      "Grúa portátil de quinta rueda montada en un tractocamión de R&J")),
+    ("rental-unit-closeup", 1200, 800,
+     ("The lift arm", "Its arm reaches under the front of the disabled truck and lifts it. The tractor becomes a wrecker.",
+      "Close-up of the wrecker unit's lift arm on the tractor's fifth wheel"),
+     ("El brazo", "Su brazo entra por debajo del frente del camión averiado y lo levanta. El tractocamión se convierte en grúa.",
+      "Detalle del brazo de levantar de la grúa de quinta rueda")),
+    ("rental-unit-towing", 1400, 1050,
+     ("Ready to tow", "With the front lifted and chained, the tractor tows the truck to the shop, the yard or wherever it needs to go.",
+      "Fifth wheel wrecker unit lifting the front of an old truck, ready to tow"),
+     ("Lista para remolcar", "Con el frente levantado y encadenado, el tractocamión lleva el camión al taller, al patio o a donde tenga que ir.",
+      "Grúa de quinta rueda levantando el frente de un camión antiguo, lista para remolcarlo")),
+]
+
+
+def rental_explainer(lang):
+    """Photo explainer for the rental pages: what the fifth wheel wrecker unit is (real R&J photos)."""
+    t = (lambda en, es: en if lang == "en" else es)
+    cards = ""
+    for i, (name, w, h, en, es) in enumerate(RENTAL_STEPS):
+        head, text, alt = en if lang == "en" else es
+        cards += ('<figure class="explain-card"><picture><source type="image/webp" srcset="/img/%s-sm.webp">'
+                  '<img src="/img/%s.jpg" alt="%s" width="%d" height="%d" loading="lazy" decoding="async"></picture>'
+                  '<figcaption><span class="step">%d</span><h3>%s</h3><p>%s</p></figcaption></figure>') % (
+            name, name, escape(alt), w, h, i + 1, head, text)
+    note = t("<b>It is not a construction crane.</b> No boom and no outriggers: it does not lift materials or loads. It lifts and tows trucks.",
+             "<b>No es una grúa de construcción.</b> No tiene pluma ni estabilizadores: no levanta materiales ni cargas. Levanta y remolca camiones.")
+    return ('<section class="section" id="what-you-rent"><div class="wrap">'
+            '<div class="sec-head"><div><span class="kicker">%s</span><h2>%s</h2></div><p>%s</p></div>'
+            '<div class="explain">%s</div><p class="explain-note">%s</p></div></section>') % (
+        t("What you rent", "Lo que usted renta"), t("A fifth wheel wrecker, in 3 photos", "La grúa de quinta rueda, en 3 fotos"),
+        t("If you have never seen one, these real photos of our unit show what it is and how it works.",
+          "Si nunca ha visto una, estas fotos reales de nuestra unidad le muestran qué es y cómo funciona."),
+        cards, note)
+
+
 def related_services(lang, exclude=None):
     t = (lambda en, es: en if lang == "en" else es)
     items = [("svc-" + sv["key"], sv["nav"][lang]) for sv in SERVICES] + [("towing", t("Heavy towing", "Grúa pesada")), ("freight", t("Freight & contracts", "Carga y contratos"))]
@@ -1046,11 +1090,12 @@ def page_service(lang, sv):
     <div class="prose" style="margin-top:22px">{''.join('<p>%s</p>' % p for p in c['paras'])}</div></div>
   <div><h3 style="font-family:var(--display);text-transform:uppercase;font-size:24px;margin-bottom:14px">{t('What we handle', 'Lo que atendemos')}</h3>{checks(c['checks'])}</div>
 </div></section>
+{rental_explainer(lang) if rental else ''}
 <section class="section"><div class="wrap">{features(c['features'])}
   <div style="margin-top:34px"><span class="kicker">{t('Where we work', 'Dónde trabajamos')}</span><div style="margin-top:14px">{chips(c['places'])}</div></div>
 </div></section>
-{carousel(lang, 'crane' if rental else ('tow' if tow else 'freight'), light=True)}
-{cta_band(lang, *((t("Need the crane for a job?", "¿Necesita la grúa para un trabajo?"), t("With or without operator. One call to check availability.", "Con o sin operador. Una llamada para ver disponibilidad.")) if rental else ()))}
+{carousel(lang, 'rental' if rental else ('tow' if tow else 'freight'), light=True, **(dict(title=t("Our wrecker unit, up close", "Nuestra grúa de quinta rueda, de cerca"), sub=t("Real photos of the unit we rent. Swipe or use the arrows.", "Fotos reales de la unidad que rentamos. Deslice o use las flechas.")) if rental else dict()))}
+{cta_band(lang, *((t("Need the wrecker unit for a job?", "¿Necesita la grúa de quinta rueda?"), t("With or without operator. One call to check availability.", "Con o sin operador. Una llamada para ver disponibilidad.")) if rental else ()))}
 <section class="section light"><div class="wrap">
   <div class="sec-head single"><span class="kicker">FAQ</span><h2>{t('Questions', 'Preguntas frecuentes')}</h2></div>
   {faq_block(c['faqs'])}
