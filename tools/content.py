@@ -14,13 +14,13 @@ AREAS = [
         "schema_areas": ["Orlando, FL", "Orange County, FL", "Osceola County, FL", "Seminole County, FL", "Lake County, FL"],
         "content": {
             "en": {
-                "title": "Heavy Towing & Freight Trucking in Orlando, FL | 24/7 | R&J Transport Service Inc.",
-                "desc": "Orlando heavy towing 24/7 and local freight trucking from our yard at 4980 Patch Rd since 2004. Semis, buses, equipment. Call (407) 595-9726.",
+                "title": "Heavy Towing & Freight Trucking in Orlando, FL | R&J Transport Service Inc.",
+                "desc": "Orlando heavy towing and local freight trucking from our yard at 4980 Patch Rd since 2004. Semis, buses, equipment. Call (407) 595-9726.",
                 "kicker": "Orlando, FL · Home base since 2004",
                 "h1": 'Heavy Towing &amp; Trucking in <span class="red-text">Orlando</span>',
                 "lede": "Our yard is in southeast Orlando at 4980 Patch Rd. This is where our trucks and wreckers start every day — and where we respond fastest.",
-                "tow_h": "24/7 heavy towing in Orlando",
-                "tow_p": ["From I-4 through downtown to the Beachline (SR 528), SR 417 and the Florida Turnpike, we tow semis, tractor-trailers, box trucks, buses and heavy equipment around the clock.",
+                "tow_h": "Heavy towing in Orlando",
+                "tow_p": ["From I-4 through downtown to the Beachline (SR 528), SR 417 and the Florida Turnpike, we tow semis, tractor-trailers, box trucks, buses and heavy equipment.",
                           "Being based near Orlando International Airport means short drive times to the busiest commercial corridors in Central Florida, including the warehouse districts along the Beachline and the Turnpike."],
                 "fr_h": "Local &amp; regional freight from Orlando",
                 "fr_p": ["Central Florida is one of the busiest distribution hubs in the Southeast. We run local and regional freight for distributors, manufacturers and construction companies across the metro area.",
@@ -29,17 +29,17 @@ AREAS = [
                 "cov_p": "Fastest response across Orange, Osceola, Seminole and Lake counties, and along I-4 from Volusia to Polk.",
                 "places": ["Orlando", "Kissimmee", "Sanford", "Apopka", "Winter Park", "Lake Buena Vista", "Winter Garden", "Ocoee", "Clermont", "St. Cloud", "Oviedo", "Lake Nona", "Pine Castle", "Conway"],
                 "faqs": [("Where is your Orlando yard?", "4980 Patch Rd, Orlando, FL 32822 — southeast Orlando, near Orlando International Airport and SR 528."),
-                         ("Do you tow semis on I-4 at night?", "Yes. Heavy towing dispatch answers 24 hours a day at (407) 595-9726, including nights, weekends and holidays."),
+                         ("Do you tow semis on I-4 at night?", "Regular hours are 8:00 AM–5:00 PM. For emergency service after 5:00 PM, please call (407) 595-9726 to check availability. After-hours rates are higher."),
                          ("Do you run local freight inside Orlando?", "Yes. Along with regional lanes, we handle local freight moves and recurring routes inside the Orlando metro area.")],
             },
             "es": {
-                "title": "Grúa Pesada y Transporte de Carga en Orlando, FL | 24/7 | R&J Transport Service Inc.",
-                "desc": "Grúa pesada 24/7 en Orlando y transporte de carga local desde nuestro patio en 4980 Patch Rd desde 2004. Semis, autobuses, equipo. Llame al (407) 595-9726.",
+                "title": "Grúa Pesada y Transporte de Carga en Orlando, FL | R&J Transport Service Inc.",
+                "desc": "Grúa pesada en Orlando y transporte de carga local desde nuestro patio en 4980 Patch Rd desde 2004. Semis, autobuses, equipo. Llame al (407) 595-9726.",
                 "kicker": "Orlando, FL · Nuestra base desde 2004",
                 "h1": 'Grúa Pesada y Carga en <span class="red-text">Orlando</span>',
                 "lede": "Nuestro patio está en el sureste de Orlando, en 4980 Patch Rd. Aquí salen nuestros camiones y grúas cada día — y aquí respondemos más rápido.",
-                "tow_h": "Grúa pesada 24/7 en Orlando",
-                "tow_p": ["Desde la I-4 en el centro hasta la Beachline (SR 528), la SR 417 y el Florida Turnpike, remolcamos semis, tractocamiones, camiones caja, autobuses y equipo pesado a toda hora.",
+                "tow_h": "Grúa pesada en Orlando",
+                "tow_p": ["Desde la I-4 en el centro hasta la Beachline (SR 528), la SR 417 y el Florida Turnpike, remolcamos semis, tractocamiones, camiones caja, autobuses y equipo pesado.",
                           "Estar cerca del Aeropuerto Internacional de Orlando nos da tiempos cortos hacia los corredores comerciales más activos de Florida Central, incluidas las zonas de almacenes junto a la Beachline y el Turnpike."],
                 "fr_h": "Carga local y regional desde Orlando",
                 "fr_p": ["Florida Central es uno de los centros de distribución más activos del Sureste. Movemos carga local y regional para distribuidores, fabricantes y constructoras en toda el área metropolitana.",
@@ -48,7 +48,7 @@ AREAS = [
                 "cov_p": "Respuesta más rápida en los condados Orange, Osceola, Seminole y Lake, y a lo largo de la I-4 de Volusia a Polk.",
                 "places": ["Orlando", "Kissimmee", "Sanford", "Apopka", "Winter Park", "Lake Buena Vista", "Winter Garden", "Ocoee", "Clermont", "St. Cloud", "Oviedo", "Lake Nona", "Pine Castle", "Conway"],
                 "faqs": [("¿Dónde está su patio en Orlando?", "4980 Patch Rd, Orlando, FL 32822 — sureste de Orlando, cerca del Aeropuerto Internacional de Orlando y la SR 528."),
-                         ("¿Remolcan semis en la I-4 de noche?", "Sí. El despacho de grúa pesada atiende las 24 horas al (407) 595-9726, incluidas noches, fines de semana y feriados."),
+                         ("¿Remolcan semis en la I-4 de noche?", "Horario regular: 8:00 a. m.–5:00 p. m. Si necesita servicio de emergencia después de las 5:00 p. m., llame al (407) 595-9726 para confirmar disponibilidad. Fuera del horario regular se cobra una tarifa más alta."),
                          ("¿Hacen carga local dentro de Orlando?", "Sí. Además de rutas regionales, hacemos movimientos locales y rutas recurrentes dentro del área metropolitana de Orlando.")],
             },
         },
@@ -284,7 +284,7 @@ BLOG_POSTS = [
 <p>If freight is going to be late, the sooner the receiver knows, the better. Fleet managers should log the tow details, the destination shop and the expected timeline so the next decisions — repair, swap tractor, or transfer the load — happen quickly.</p>
 <h3>Set your fleet up before it happens</h3>
 <p>Companies running regular freight in Florida save time by setting up an account with a heavy towing provider ahead of time. Dispatch already has your billing, preferred shops and contact list on file, so the call is shorter and the truck rolls faster.</p>
-<p>R&amp;J Transport Service Inc. has been towing heavy vehicles out of Orlando since 2004. Our dispatch line, <a href="tel:+14075959726">(407) 595-9726</a>, is answered 24 hours a day.</p>
+<p>R&amp;J Transport Service Inc. has been towing heavy vehicles out of Orlando since 2004. Our dispatch line, <a href="tel:+14075959726">(407) 595-9726</a>, is open 8:00 AM–5:00 PM; for emergency service after 5:00 PM, call to check availability.</p>
 """,
             "es": """
 <p>Un tractocamión cargado detenido en una carretera de Florida es primero un problema de seguridad y enseguida un problema de dinero. Lo que haga en la primera media hora decide qué tan rápido vuelve a moverse la unidad — y cuánto termina costando el retraso.</p>
@@ -301,7 +301,7 @@ BLOG_POSTS = [
 <p>Si la carga va a llegar tarde, mientras antes lo sepa el receptor, mejor. Los gerentes de flota deben registrar los datos del remolque, el taller de destino y el tiempo estimado para que las siguientes decisiones — reparar, cambiar de tractor o transferir la carga — se tomen rápido.</p>
 <h3>Registre su flota antes de que pase</h3>
 <p>Las empresas que mueven carga con frecuencia en Florida ahorran tiempo abriendo una cuenta con una empresa de grúa pesada por adelantado. El despacho ya tiene su facturación, talleres preferidos y contactos, así que la llamada es más corta y la grúa sale más rápido.</p>
-<p>R&amp;J Transport Service Inc. remolca vehículos pesados desde Orlando desde 2004. Nuestra línea de despacho, <a href="tel:+14075959726">(407) 595-9726</a>, atiende las 24 horas.</p>
+<p>R&amp;J Transport Service Inc. remolca vehículos pesados desde Orlando desde 2004. Nuestra línea de despacho, <a href="tel:+14075959726">(407) 595-9726</a>, atiende de 8:00 a. m. a 5:00 p. m.; para emergencias después de las 5:00 p. m., llame para confirmar disponibilidad.</p>
 """,
         },
     },
@@ -364,12 +364,12 @@ BLOG_POSTS = [
                   "es": "Cómo elegir una empresa de grúa pesada para su flota"},
         "seo_title": {"en": "How to Choose a Heavy Towing Company for Your Fleet | R&J Transport Service Inc.",
                       "es": "Cómo Elegir una Empresa de Grúa Pesada para su Flota | R&J Transport Service Inc."},
-        "excerpt": {"en": "Seven things fleet managers should check before a breakdown happens — from 24/7 dispatch to equipment, coverage area and track record.",
-                    "es": "Siete cosas que un gerente de flota debe revisar antes de una avería — desde despacho 24/7 hasta equipo, cobertura y trayectoria."},
+        "excerpt": {"en": "Seven things fleet managers should check before a breakdown happens — from after-hours dispatch to equipment, coverage area and track record.",
+                    "es": "Siete cosas que un gerente de flota debe revisar antes de una avería — desde el despacho fuera de horario hasta equipo, cobertura y trayectoria."},
         "body": {
             "en": """
 <p>The worst time to pick a heavy towing company is at 2 a.m. with a loaded truck on the shoulder. Fleet managers who choose ahead of time get faster, cheaper and less stressful recoveries. Here's what to check.</p>
-<h3>1. Real 24/7 dispatch</h3>
+<h3>1. After-hours dispatch</h3>
 <p>Breakdowns don't keep business hours. Call the number at night and see who answers. You want a dispatcher who can make decisions, not a voicemail.</p>
 <h3>2. Heavy-duty equipment</h3>
 <p>Ask what the company can tow: tractor-trailers, loaded trailers, buses, dump trucks, construction equipment. A company that specializes in heavy towing will tell you plainly what it can and can't handle.</p>
@@ -387,7 +387,7 @@ BLOG_POSTS = [
 """,
             "es": """
 <p>El peor momento para elegir una empresa de grúa pesada es a las 2 a.m. con un camión cargado en el acotamiento. Los gerentes de flota que eligen con anticipación logran rescates más rápidos, más baratos y con menos estrés. Esto es lo que debe revisar.</p>
-<h3>1. Despacho 24/7 de verdad</h3>
+<h3>1. Despacho fuera de horario</h3>
 <p>Las averías no respetan horarios. Llame al número de noche y vea quién contesta. Usted quiere un despachador que pueda tomar decisiones, no un buzón de voz.</p>
 <h3>2. Equipo para trabajo pesado</h3>
 <p>Pregunte qué pueden remolcar: tractocamiones, tráileres cargados, autobuses, volteos, equipo de construcción. Una empresa especializada en grúa pesada le dirá con claridad qué puede y qué no puede manejar.</p>
@@ -420,7 +420,7 @@ REVIEWS = []
 
 # ---------------------------------------------------------------------------
 # Service landing pages (SEO): one page per high-intent search, EN + ES.
-# Facts only from the business: 24/7 dispatch, Orlando yard at 4980 Patch Rd,
+# Facts only from the business: hours 8 AM-5 PM (after-hours emergencies: call, higher rate), Orlando yard at 4980 Patch Rd,
 # heavy wreckers + operators, $100 Zelle tow deposit, freight across FL/Southeast.
 # ---------------------------------------------------------------------------
 SERVICES = [
@@ -431,11 +431,11 @@ SERVICES = [
         "nav": {"en": "Highway & roadside towing", "es": "Grúa en carretera"},
         "content": {
             "en": {
-                "title": "Roadside & Highway Towing in Orlando, FL | 24/7 | R&J Transport Service Inc.",
-                "desc": "Broken down on I-4, the Turnpike or SR 528? 24/7 roadside and highway towing in Orlando for semis, trucks, buses and heavy equipment. Call (407) 595-9726.",
-                "kicker": "Highway towing · Orlando, FL · 24/7",
+                "title": "Roadside & Highway Towing in Orlando, FL | R&J Transport Service Inc.",
+                "desc": "Broken down on I-4, the Turnpike or SR 528? Roadside and highway towing in Orlando for semis, trucks, buses and heavy equipment. Call (407) 595-9726.",
+                "kicker": "Highway towing · Orlando, FL",
                 "h1": 'Roadside &amp; <span class="red-text">Highway Towing</span> in Orlando',
-                "lede": "Stopped on I-4, the Turnpike, SR 528 or SR 417? Our heavy wreckers handle roadside breakdowns and highway recoveries around Orlando, 24 hours a day, 7 days a week.",
+                "lede": "Stopped on I-4, the Turnpike, SR 528 or SR 417? Our heavy wreckers handle roadside breakdowns and highway recoveries around Orlando. Regular hours 8:00 AM–5:00 PM; after 5:00 PM, call to check emergency availability.",
                 "h2": "When your truck stops on the highway",
                 "paras": ["A commercial vehicle on the shoulder is a safety problem first and a cost problem right after. R&amp;J Transport Service Inc. runs heavy-duty wreckers out of southeast Orlando, minutes from SR 528, SR 417 and the Turnpike, so we reach the main highways around the city quickly.",
                           "We tow the vehicle to your shop, dealer, terminal or our yard, and we can take it long distance if it needs to go home."],
@@ -444,17 +444,17 @@ SERVICES = [
                              ("hook", "Accident recovery", "Heavy recovery after collisions, rollovers and vehicles off the road."),
                              ("route", "Tow to your shop", "Local tows across Orlando or long-distance tows across Florida and the Southeast.")],
                 "places": ["I-4", "Florida Turnpike", "SR 528 (Beachline)", "SR 417", "I-95", "Orlando", "Kissimmee", "Sanford", "Apopka", "Winter Garden", "Lake Buena Vista", "Clermont"],
-                "faqs": [("Do you tow on I-4 and the Turnpike?", "Yes. We handle roadside and highway towing on I-4, the Florida Turnpike, SR 528, SR 417, I-95 and the roads around Orlando, 24 hours a day."),
+                "faqs": [("Do you tow on I-4 and the Turnpike?", "Yes. We handle roadside and highway towing on I-4, the Florida Turnpike, SR 528, SR 417, I-95 and the roads around Orlando."),
                          ("What should I do while I wait?", "Get yourself and any passengers out of traffic, turn on your hazard lights, put out your warning devices and call 911 if anyone is hurt. Then call (407) 595-9726 with your exact location."),
                          ("Do you tow cars?", "We specialize in heavy vehicles: semis, trucks, buses, RVs and equipment. Call and the dispatcher will tell you straight if it's a job for us."),
                          ("Is there a deposit?", "Yes. To confirm a tow we ask for a $100 deposit by Zelle to (407) 595-9726 (R&J Transport Service Inc.). It is applied to your final bill and may be refundable in some cases.")],
             },
             "es": {
-                "title": "Servicio de Grúa en Carretera en Orlando, FL | 24 Horas | R&J Transport Service Inc.",
-                "desc": "¿Se quedó en la I-4, el Turnpike o la SR 528? Servicio de grúa en carretera 24 horas en Orlando para semis, camiones, autobuses y equipo pesado. Llame al (407) 595-9726.",
-                "kicker": "Grúa en carretera · Orlando, FL · 24 horas",
+                "title": "Servicio de Grúa en Carretera en Orlando, FL | R&J Transport Service Inc.",
+                "desc": "¿Se quedó en la I-4, el Turnpike o la SR 528? Servicio de grúa en carretera en Orlando para semis, camiones, autobuses y equipo pesado. Llame al (407) 595-9726.",
+                "kicker": "Grúa en carretera · Orlando, FL",
                 "h1": 'Servicio de <span class="red-text">Grúa en Carretera</span> en Orlando',
-                "lede": "¿Se detuvo en la I-4, el Turnpike, la SR 528 o la SR 417? Nuestras grúas pesadas atienden averías y rescates en carretera alrededor de Orlando, las 24 horas, los 7 días de la semana.",
+                "lede": "¿Se detuvo en la I-4, el Turnpike, la SR 528 o la SR 417? Nuestras grúas pesadas atienden averías y rescates en carretera alrededor de Orlando. Horario regular 8:00 a. m.–5:00 p. m.; después de las 5:00 p. m., llame para confirmar disponibilidad de emergencia.",
                 "h2": "Cuando su camión se detiene en la carretera",
                 "paras": ["Un vehículo comercial en el paseo es primero un problema de seguridad y enseguida un problema de dinero. R&amp;J Transport Service Inc. opera grúas pesadas desde el sureste de Orlando, a minutos de la SR 528, la SR 417 y el Turnpike, para llegar rápido a las carreteras principales de la ciudad.",
                           "Llevamos el vehículo a su taller, concesionario, terminal o a nuestro patio, y también lo trasladamos a larga distancia si necesita regresar a casa."],
@@ -463,7 +463,7 @@ SERVICES = [
                              ("hook", "Rescate en accidentes", "Rescate pesado después de choques, volcaduras y vehículos fuera de la vía."),
                              ("route", "Remolque a su taller", "Remolque local en Orlando o de larga distancia en Florida y el Sureste.")],
                 "places": ["I-4", "Florida Turnpike", "SR 528 (Beachline)", "SR 417", "I-95", "Orlando", "Kissimmee", "Sanford", "Apopka", "Winter Garden", "Lake Buena Vista", "Clermont"],
-                "faqs": [("¿Dan servicio de grúa en la I-4 y el Turnpike?", "Sí. Atendemos grúa en carretera en la I-4, el Florida Turnpike, la SR 528, la SR 417, la I-95 y las vías alrededor de Orlando, las 24 horas."),
+                "faqs": [("¿Dan servicio de grúa en la I-4 y el Turnpike?", "Sí. Atendemos grúa en carretera en la I-4, el Florida Turnpike, la SR 528, la SR 417, la I-95 y las vías alrededor de Orlando."),
                          ("¿Qué hago mientras llega la grúa?", "Salga del tráfico con sus pasajeros, encienda las luces de emergencia, coloque sus triángulos y llame al 911 si hay heridos. Después llame al (407) 595-9726 con su ubicación exacta."),
                          ("¿Remolcan carros?", "Nos especializamos en vehículos pesados: semis, camiones, autobuses, casas rodantes y equipo. Llame y el despachador le dirá con franqueza si es un trabajo para nosotros."),
                          ("¿Piden depósito?", "Sí. Para confirmar el servicio pedimos un depósito de $100 por Zelle al (407) 595-9726 (R&J Transport Service Inc.). Se descuenta del total del servicio y puede ser reembolsable en algunos casos.")],

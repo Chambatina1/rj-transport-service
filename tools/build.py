@@ -153,21 +153,23 @@ def stamp_svg(lang):
 UI = {
     "en": {
         "nav": [("towing", "Heavy Towing"), ("freight", "Freight & Contracts"), ("svc-rental", "Wrecker Unit Rental"), ("areas", "Service Areas"), ("blog", "Blog"), ("contact", "Contact")],
-        "call": "Call 24/7", "quote": "Get a Quote", "skip": "Skip to content",
-        "strip_left": "24-hour heavy towing &amp; dispatch", "strip_right": "Serving Florida &amp; the Southeast since 2004",
+        "call": "Call now", "quote": "Get a Quote", "skip": "Skip to content",
+        "strip_left": "Regular hours · 8:00 AM–5:00 PM · Emergency service after hours", "strip_right": "Serving Florida &amp; the Southeast since 2004",
         "lang_label": "ES", "lang_title": "Ver en español", "home": "Home",
         "foot_about": "Heavy towing and freight trucking from Orlando, Florida since 2004. Statewide, across the Southeast and further north.",
         "foot_services": "Services", "foot_areas": "Service Areas", "foot_contact": "Contact", "rights": "All rights reserved.",
-        "hours": "Open 24 hours, 7 days a week", "directions": "Get directions", "text_us": "Quote",
+        "hours": "Regular Hours · 8:00 AM–5:00 PM",
+        "after_hours": "For emergency service after 5:00 PM, please call to check availability. After-hours rates are higher.", "directions": "Get directions", "text_us": "Quote",
     },
     "es": {
         "nav": [("towing", "Grúa Pesada"), ("freight", "Carga y Contratos"), ("svc-rental", "Grúa de Quinta Rueda"), ("areas", "Áreas de Servicio"), ("blog", "Blog"), ("contact", "Contacto")],
-        "call": "Llame 24/7", "quote": "Cotizar", "skip": "Ir al contenido",
-        "strip_left": "Grúa pesada y despacho las 24 horas", "strip_right": "Sirviendo a Florida y el Sureste desde 2004",
+        "call": "Llame ahora", "quote": "Cotizar", "skip": "Ir al contenido",
+        "strip_left": "Horario regular · 8:00 a. m.–5:00 p. m. · Emergencias fuera de horario", "strip_right": "Sirviendo a Florida y el Sureste desde 2004",
         "lang_label": "EN", "lang_title": "View in English", "home": "Inicio",
         "foot_about": "Grúa pesada y transporte de carga desde Orlando, Florida, desde 2004. Todo el estado, el Sureste y más al norte.",
         "foot_services": "Servicios", "foot_areas": "Áreas de servicio", "foot_contact": "Contacto", "rights": "Todos los derechos reservados.",
-        "hours": "Abierto 24 horas, 7 días", "directions": "Cómo llegar", "text_us": "Cotizar",
+        "hours": "Horario regular · 8:00 a. m.–5:00 p. m.",
+        "after_hours": "Si necesita servicio de emergencia después de las 5:00 p. m., llame para confirmar disponibilidad. Fuera del horario regular se cobra una tarifa más alta.", "directions": "Cómo llegar", "text_us": "Cotizar",
     },
 }
 
@@ -193,14 +195,14 @@ def business_schema(lang):
         "email": SITE["email"],
         "priceRange": "$$",
         "foundingDate": str(SITE["founded"]),
-        "description": ("Heavy towing and freight trucking company in Orlando, FL since 2004. 24-hour heavy-duty towing and contract freight hauling across Florida, the Southeast and beyond."
+        "description": ("Heavy towing and freight trucking company in Orlando, FL since 2004. Heavy-duty towing and contract freight hauling across Florida, the Southeast and beyond."
                         if lang == "en" else
-                        "Empresa de grúa pesada y transporte de carga en Orlando, FL desde 2004. Grúa pesada 24 horas y transporte de carga por contrato en Florida, el Sureste y más allá."),
+                        "Empresa de grúa pesada y transporte de carga en Orlando, FL desde 2004. Grúa pesada y transporte de carga por contrato en Florida, el Sureste y más allá."),
         "address": {"@type": "PostalAddress", "streetAddress": SITE["street"], "addressLocality": SITE["city"],
                     "addressRegion": SITE["region"], "postalCode": SITE["zip"], "addressCountry": "US"},
         "openingHoursSpecification": {"@type": "OpeningHoursSpecification",
                                       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-                                      "opens": "00:00", "closes": "23:59"},
+                                      "opens": "08:00", "closes": "17:00"},
         "areaServed": [{"@type": "State", "name": n} for n in area_names],
         "hasMap": MAPS_URL,
         "identifier": {"@type": "PropertyValue", "propertyID": "USDOT", "value": SITE["usdot"]},
@@ -272,8 +274,8 @@ def cta_band(lang, title=None, sub=None):
         '<section class="cta-band"><div class="wrap"><div>'
         '<h2>%s</h2><p>%s</p></div>'
         '<a class="phone-big" href="tel:%s">%s%s</a></div></section>'
-    ) % (title or t("Stuck on the road? We roll 24/7.", "¿Varado en la carretera? Salimos 24/7."),
-         sub or t("Heavy towing, recovery and dispatch — day or night, one call.", "Grúa pesada, rescate y despacho — de día o de noche, una sola llamada."),
+    ) % (title or t("Stuck on the road? Call us.", "¿Varado en la carretera? Llámenos."),
+         sub or t("Regular hours 8:00 AM–5:00 PM. For emergency service after 5:00 PM, please call to check availability. After-hours rates are higher.", "Horario regular 8:00 a. m.–5:00 p. m. Si necesita servicio de emergencia después de las 5:00 p. m., llame para confirmar disponibilidad. Fuera del horario regular se cobra una tarifa más alta."),
          SITE["phone_e164"], ic("phone"), SITE["phone_display"])
 
 
@@ -298,13 +300,13 @@ def quote_section(lang, default_mode="freight", title=None, intro=None):
         '<div class="nap">'
         '<div>%s<p><b>%s</b><a href="tel:%s">%s</a></p></div>'
         '<div>%s<p><b>%s</b><a href="%s" target="_blank" rel="noopener">%s<br>%s, %s %s</a></p></div>'
-        '<div>%s<p><b>%s</b><span>%s</span></p></div>'
+        '<div>%s<p><b>%s</b><span>%s<br><small>%s</small></span></p></div>'
         '<div>%s<p><b>Email</b><a href="mailto:%s">%s</a></p></div>'
         '<div>%s<p><b>USDOT</b><span>#%s</span></p></div>'
         '</div>'
-    ) % (ic("phone"), t("Phone · 24/7", "Teléfono · 24/7"), SITE["phone_e164"], SITE["phone_display"],
+    ) % (ic("phone"), t("Phone", "Teléfono"), SITE["phone_e164"], SITE["phone_display"],
          ic("pin"), t("Yard & office", "Patio y oficina"), MAPS_URL, SITE["street"], SITE["city"], SITE["region"], SITE["zip"],
-         ic("clock"), t("Hours", "Horario"), UI[lang]["hours"],
+         ic("clock"), t("Hours", "Horario"), UI[lang]["hours"], UI[lang]["after_hours"],
          ic("mail"), SITE["email"], SITE["email"],
          ic("shield"), SITE["usdot"])
     return (
@@ -631,7 +633,7 @@ def shell(lang, key, title, desc, body, schemas=(), og_image="/img/yard-wrecker.
       <div><h2>{ui['foot_areas']}</h2><ul>{foot_areas}</ul></div>
       <div><h2>{ui['foot_contact']}</h2>
         <address><strong style="color:#fff">{SITE['legal']}</strong><br>{SITE['street']}<br>{SITE['city']}, {SITE['region']} {SITE['zip']}<br>
-        <a href="tel:{SITE['phone_e164']}" style="color:#fff;font-weight:700">{SITE['phone_display']}</a><br><a href="mailto:{SITE['email']}">{SITE['email']}</a><br>{ui['hours']}<br>USDOT #{SITE['usdot']}<br>
+        <a href="tel:{SITE['phone_e164']}" style="color:#fff;font-weight:700">{SITE['phone_display']}</a><br><a href="mailto:{SITE['email']}">{SITE['email']}</a><br>{ui['hours']}<br>{ui['after_hours']}<br>USDOT #{SITE['usdot']}<br>
         <a href="{MAPS_URL}" target="_blank" rel="noopener">{ui['directions']} &rarr;</a></address>
         <p style="margin-top:14px">{review_btn(lang, "btn btn-ghost btn-sm")}</p>
       </div>
@@ -678,13 +680,13 @@ def lanes_html(lang):
 def page_home(lang):
     t = (lambda en, es: en if lang == "en" else es)
     faqs = t([
-        ("Do you offer heavy towing 24 hours a day?", "Yes. Our heavy towing line, (407) 595-9726, is answered 24 hours a day, 7 days a week, including weekends and holidays."),
+        ("What are your hours?", "Regular hours are 8:00 AM–5:00 PM. For emergency service after 5:00 PM, please call (407) 595-9726 to check availability. After-hours rates are higher."),
         ("Where are you located?", "Our yard and office are at 4980 Patch Rd, Orlando, FL 32822, in southeast Orlando with quick access to SR 528, the Florida Turnpike and I-4."),
         ("Do you haul freight outside Florida?", "Yes. We run freight across all of Florida, into neighboring states such as Georgia and Alabama, and further north along the I-75 and I-95 corridors. Tell us your lanes and we will quote them."),
         ("Do you work with large companies on recurring contracts?", "Yes. We set up dedicated lanes and recurring schedules for shippers, distributors, manufacturers and construction companies, with one dispatcher as your point of contact."),
         ("How long have you been in business?", "R&J Transport Service Inc. has been operating out of Orlando since 2004."),
     ], [
-        ("¿Ofrecen grúa pesada las 24 horas?", "Sí. Nuestra línea de grúa pesada, (407) 595-9726, atiende las 24 horas, los 7 días de la semana, incluidos fines de semana y feriados."),
+        ("¿Cuál es su horario?", "Horario regular: 8:00 a. m.–5:00 p. m. Si necesita servicio de emergencia después de las 5:00 p. m., llame al (407) 595-9726 para confirmar disponibilidad. Fuera del horario regular se cobra una tarifa más alta."),
         ("¿Dónde están ubicados?", "Nuestro patio y oficina están en 4980 Patch Rd, Orlando, FL 32822, en el sureste de Orlando, con acceso rápido a la SR 528, el Florida Turnpike y la I-4."),
         ("¿Transportan carga fuera de Florida?", "Sí. Movemos carga por toda Florida, hacia estados vecinos como Georgia y Alabama, y más al norte por los corredores de la I-75 y la I-95. Díganos sus rutas y se las cotizamos."),
         ("¿Trabajan con empresas grandes por contrato?", "Sí. Armamos rutas dedicadas y horarios recurrentes para embarcadores, distribuidores, fabricantes y constructoras, con un solo despachador como su contacto."),
@@ -697,7 +699,7 @@ def page_home(lang):
     <div>
       <span class="kicker">{t('Orlando, Florida · Since 2004', 'Orlando, Florida · Desde 2004')}</span>
       <h1><span class="thin">{t('Heavy towing &amp; freight trucking', 'Grúa pesada y transporte de carga')}</span>{t('Built to move <span class="red-text">heavy</span>. Built to last.', 'Hechos para mover lo <span class="red-text">pesado</span>. Hechos para durar.')}</h1>
-      <p class="lede">{t(f'Since 2004, R&amp;J Transport Service Inc. has moved freight for companies across Florida and the Southeast, and gotten heavy trucks back on the road, 24 hours a day, 7 days a week.', f'Desde 2004, R&amp;J Transport Service Inc. ha movido carga para empresas en Florida y el Sureste — y ha puesto camiones pesados de vuelta en la carretera, las 24 horas.')}</p>
+      <p class="lede">{t(f'Since 2004, R&amp;J Transport Service Inc. has moved freight for companies across Florida and the Southeast, and gotten heavy trucks back on the road.', f'Desde 2004, R&amp;J Transport Service Inc. ha movido carga para empresas en Florida y el Sureste — y ha puesto camiones pesados de vuelta en la carretera.')}</p>
       <div class="ctas">{call_btn(lang)}{quote_link(lang, label=t('Get a Freight Quote', 'Cotizar un Flete'), mode='freight')}</div>
     </div>
     <div class="stamp">{stamp_svg(lang)}</div>
@@ -706,17 +708,17 @@ def page_home(lang):
 <div class="hazard"></div>
 <section class="proof" aria-label="{t('At a glance', 'En resumen')}"><div class="wrap"><ul>
   <li><b><em>2004</em></b><span>{t('Operating out of Orlando', 'Operando desde Orlando')}</span></li>
-  <li><b>24/7</b><span>{t('Heavy towing &amp; dispatch', 'Grúa pesada y despacho')}</span></li>
+  <li><b>8–5</b><span>{t('Regular hours · emergencies: call', 'Horario regular · emergencias: llame')}</span></li>
   <li><b>FL<em>+</em>SE</b><span>{t('Florida, the Southeast &amp; north', 'Florida, el Sureste y más al norte')}</span></li>
   <li><b>#{SITE['usdot']}</b><span>{t('USDOT-registered carrier', 'Transportista registrado USDOT')}</span></li>
 </ul></div></section>
 
 <section class="section light" id="services"><div class="wrap">
   <div class="sec-head"><div><span class="kicker">{t('Three divisions. One phone.', 'Tres divisiones. Un teléfono.')}</span><h2>{t('Towing that shows up. Freight that arrives.', 'Grúas que llegan. Carga que se entrega.')}</h2></div>
-  <p>{t('Whether a loaded tractor-trailer is down on I-4 at 3 a.m. or you need steady capacity on a lane every week, you deal with the same Orlando company that has been doing this since 2004.', 'Ya sea un tractocamión cargado detenido en la I-4 a las 3 a.m. o capacidad constante en una ruta cada semana, usted trata con la misma empresa de Orlando que hace esto desde 2004.')}</p></div>
+  <p>{t('Whether a loaded tractor-trailer is down on I-4 or you need steady capacity on a lane every week, you deal with the same Orlando company that has been doing this since 2004.', 'Ya sea un tractocamión cargado detenido en la I-4 o capacidad constante en una ruta cada semana, usted trata con la misma empresa de Orlando que hace esto desde 2004.')}</p></div>
   <div class="divisions">
     <article class="division">
-      <span class="tag">{t('Division 01 · 24/7', 'División 01 · 24/7')}</span>
+      <span class="tag">{t('Division 01', 'División 01')}</span>
       <h3>{t('Heavy Towing &amp; Recovery', 'Grúa Pesada y Rescate')}</h3>
       <p>{t('Heavy-duty towing for commercial vehicles that light-duty wreckers can’t handle.', 'Remolque pesado para vehículos comerciales que las grúas livianas no pueden mover.')}</p>
       {checks(t(['Tractor-trailers, semis &amp; box trucks', 'Buses, coaches &amp; RVs', 'Accident recovery &amp; roadside response', 'Construction &amp; heavy equipment moves'], ['Tractocamiones, semis y camiones caja', 'Autobuses y casas rodantes (RV)', 'Rescate en accidentes y asistencia en carretera', 'Traslado de equipo pesado y de construcción']))}
@@ -775,7 +777,7 @@ def page_home(lang):
     <div class="prose" style="margin-top:20px"><p>{t('Our trucks, wreckers and team work out of southeast Orlando, minutes from SR 528, the Turnpike and Orlando International Airport. That location puts us on I-4, I-95 and I-75 fast — for a tow or a load.', 'Nuestros camiones, grúas y equipo trabajan desde el sureste de Orlando, a minutos de la SR 528, el Turnpike y el Aeropuerto Internacional de Orlando. Esa ubicación nos pone rápido en la I-4, I-95 y I-75 — para una grúa o una carga.')}</p></div>
     <div class="nap">
       <div>{ic('pin')}<p><b>{t('Address', 'Dirección')}</b><a href="{MAPS_URL}" target="_blank" rel="noopener">{SITE['street']}, {SITE['city']}, {SITE['region']} {SITE['zip']}</a></p></div>
-      <div>{ic('phone')}<p><b>{t('Phone · 24 hours', 'Teléfono · 24 horas')}</b><a href="tel:{SITE['phone_e164']}">{SITE['phone_display']}</a></p></div>
+      <div>{ic('phone')}<p><b>{t('Phone', 'Teléfono')}</b><a href="tel:{SITE['phone_e164']}">{SITE['phone_display']}</a></p></div>
     </div>
     <div class="ctas"><a class="btn btn-ghost" href="{MAPS_URL}" target="_blank" rel="noopener">{UI[lang]['directions']}</a></div>
   </div>
@@ -794,8 +796,8 @@ def page_home(lang):
 """
     title = t("Heavy Towing & Freight Trucking in Orlando, FL | Since 2004 | R&J Transport Service Inc.",
               "Servicio de Grúa Pesada y Transporte de Carga en Orlando, FL | Desde 2004 | R&J Transport Service Inc.")
-    desc = t("24-hour heavy towing and contract freight trucking from Orlando, FL since 2004. Serving all of Florida, the Southeast and beyond. Call (407) 595-9726.",
-             "Grúa pesada 24 horas y transporte de carga por contrato desde Orlando, FL desde 2004. Toda Florida, el Sureste y más allá. Llame al (407) 595-9726.")
+    desc = t("Heavy towing and contract freight trucking from Orlando, FL since 2004. Serving all of Florida, the Southeast and beyond. Call (407) 595-9726.",
+             "Grúa pesada y transporte de carga por contrato desde Orlando, FL desde 2004. Toda Florida, el Sureste y más allá. Llame al (407) 595-9726.")
     write(url("home", lang), shell(lang, "home", title, desc, body, [faq_schema(faqs)]))
 
 
@@ -817,10 +819,10 @@ def page_towing(lang):
         ("¿Trabajan con flotas y aseguradoras?", "Sí. Trabajamos con gerentes de flota, arrendadoras y aseguradoras. Llame para registrar su flota y que despacho tenga su información."),
         ("¿Piden depósito para el servicio de grúa?", "Sí. Para confirmar el servicio, pedimos un depósito de $100 por Zelle al (407) 595-9726 (R&J Transport Service Inc.) antes de enviar la grúa. Es una garantía de que el trabajo se hará, para que la grúa no haga el viaje en vano. El depósito se descuenta del total del servicio y puede ser reembolsable en algunos casos."),
     ])
-    body = page_hero(lang, crumbs, t("24-hour heavy towing · Orlando, FL", "Grúa pesada 24 horas · Orlando, FL"),
+    body = page_hero(lang, crumbs, t("Heavy towing · Orlando, FL", "Grúa pesada · Orlando, FL"),
                      t('Heavy-Duty <span class="red-text">Towing Service</span> in Orlando', 'Servicio de <span class="red-text">Grúa</span> en Orlando'),
-                     t("Heavy-duty tow trucks for semis, tractor-trailers, buses, box trucks and heavy equipment in Orlando and Central Florida. One call to (407) 595-9726 — day or night, every day of the year.",
-                       "Grúas pesadas para semis, tractocamiones, autobuses, camiones caja y equipo pesado en Orlando y Florida Central. Una llamada al (407) 595-9726 — de día o de noche, todos los días del año."),
+                     t("Heavy-duty tow trucks for semis, tractor-trailers, buses, box trucks and heavy equipment in Orlando and Central Florida. Call (407) 595-9726. Regular hours 8:00 AM–5:00 PM; for emergencies after 5:00 PM, call to check availability.",
+                       "Grúas pesadas para semis, tractocamiones, autobuses, camiones caja y equipo pesado en Orlando y Florida Central. Llame al (407) 595-9726. Horario regular 8:00 a. m.–5:00 p. m.; para emergencias después de las 5:00 p. m., llame para confirmar disponibilidad."),
                      img="wrecker",
                      ctas=call_btn(lang, label=t("Call Now (407) 595-9726", "Llame Ya (407) 595-9726")) + quote_link(lang, mode="tow", label=t("Request a Tow", "Solicitar Grúa")))
     body += f"""
@@ -852,7 +854,7 @@ def page_towing(lang):
     {checks(t(['Exact location — highway, mile marker or cross street', 'Vehicle type, and whether the trailer is loaded', 'What happened — breakdown, accident, stuck, off road', 'Where the vehicle needs to go', 'Fleet, insurance or PO information if applicable'], ['Ubicación exacta — carretera, marcador de milla o calle', 'Tipo de vehículo y si el tráiler va cargado', 'Qué pasó — avería, accidente, atascado, fuera de la vía', 'A dónde hay que llevar el vehículo', 'Datos de flota, seguro u orden de compra si aplica']))}
     <p>{t('Safety first: if you are on the highway, get yourself and your passengers out of traffic and call 911 if anyone is hurt.', 'Primero la seguridad: si está en la carretera, salga del tráfico con sus pasajeros y llame al 911 si hay heridos.')}</p></div>
   </div>
-  <figure class="split-media"><picture><source type="image/webp" srcset="/img/orlando-yard.webp"><img src="/img/orlando-yard.jpg" alt="{t('R&amp;J heavy towing service sign — 24 hour service, Orlando FL', 'Letrero de grúa pesada R&amp;J — servicio 24 horas, Orlando FL')}" width="1000" height="960" loading="lazy" decoding="async"></picture><figcaption>{t('Heavy Towing · 24 Hour Service', 'Grúa Pesada · Servicio 24 Horas')}</figcaption></figure>
+  <figure class="split-media"><picture><source type="image/webp" srcset="/img/orlando-yard.webp"><img src="/img/orlando-yard.jpg" alt="{t('R&amp;J heavy towing service sign at the Orlando FL yard', 'Letrero de grúa pesada R&amp;J en el patio de Orlando FL')}" width="1000" height="960" loading="lazy" decoding="async"></picture><figcaption>{t('Heavy Towing · Orlando', 'Grúa Pesada · Orlando')}</figcaption></figure>
 </div></section>
 
 {carousel(lang, 'tow', t('Our wreckers', 'Nuestras grúas'), t('Real tows. Our trucks.', 'Remolques reales. Nuestras grúas.'), t('Our own heavy-duty wreckers on the job around Orlando, plus recoveries from our archive. Swipe or use the arrows.', 'Nuestras propias grúas pesadas trabajando en Orlando, y rescates de nuestro archivo. Deslice o use las flechas.'))}
@@ -873,10 +875,10 @@ def page_towing(lang):
 {related_services(lang, 'towing')}
 {quote_section(lang, 'tow', title=t('Request a tow or set up your fleet', 'Solicite una grúa o registre su flota'))}
 """
-    title = t("Towing Service in Orlando, FL | 24/7 Heavy-Duty Tow Truck | R&J Transport Service Inc.",
-              "Servicio de Grúa en Orlando, FL | Grúa Pesada 24 Horas | R&J Transport Service Inc.")
-    desc = t("Towing service in Orlando 24/7: heavy-duty tow trucks for semis, tractor-trailers, buses, box trucks and heavy equipment. Accident recovery and long-distance tows. Call (407) 595-9726.",
-             "Servicio de grúa en Orlando 24 horas: grúas pesadas para semis, tractocamiones, autobuses, camiones caja y equipo pesado. Rescate en accidentes y larga distancia. Llame al (407) 595-9726.")
+    title = t("Towing Service in Orlando, FL | Heavy-Duty Tow Truck | R&J Transport Service Inc.",
+              "Servicio de Grúa en Orlando, FL | Grúa Pesada | R&J Transport Service Inc.")
+    desc = t("Towing service in Orlando: heavy-duty tow trucks for semis, tractor-trailers, buses, box trucks and heavy equipment. Accident recovery and long-distance tows. Call (407) 595-9726.",
+             "Servicio de grúa en Orlando: grúas pesadas para semis, tractocamiones, autobuses, camiones caja y equipo pesado. Rescate en accidentes y larga distancia. Llame al (407) 595-9726.")
     svc = service_schema(t("Heavy Duty Towing & Recovery", "Grúa Pesada y Rescate"), desc, url("towing", lang),
                          ["Orlando, FL", "Central Florida", "Florida"], lang, "Heavy duty towing")
     write(url("towing", lang), shell(lang, "towing", title, desc, body, [svc, breadcrumb_schema(crumbs), faq_schema(faqs)]))
@@ -1112,9 +1114,9 @@ def page_service(lang, sv):
 def page_contact(lang):
     t = (lambda en, es: en if lang == "en" else es)
     crumbs = [(UI[lang]["home"], url("home", lang)), (t("Contact", "Contacto"), url("contact", lang))]
-    body = page_hero(lang, crumbs, t("Contact &amp; dispatch · 24/7", "Contacto y despacho · 24/7"),
+    body = page_hero(lang, crumbs, t("Contact &amp; dispatch", "Contacto y despacho"),
                      t('Talk to <span class="red-text">Dispatch</span>', 'Hable con el <span class="red-text">Despacho</span>'),
-                     t("Call (407) 595-9726 any time for heavy towing. For freight contracts and lane quotes, use the form below and a dispatcher will reply.",
+                     t("Call (407) 595-9726 for heavy towing (regular hours 8:00 AM–5:00 PM; after 5:00 PM, call to check emergency availability). For freight contracts and lane quotes, use the form below and a dispatcher will reply.",
                        "Llame al (407) 595-9726 a cualquier hora para grúa pesada. Para contratos de carga y cotizaciones de rutas, use el formulario y un despachador le responderá."))
     body += quote_section(lang, "freight", title=t("Send us your request", "Envíenos su solicitud"))
     body += f"""
@@ -1126,10 +1128,10 @@ def page_contact(lang):
 </div></section>
 """
     body += review_band(lang)
-    title = t("Contact R&J Transport Service Inc. | 24/7 Dispatch (407) 595-9726 | Orlando, FL",
-              "Contacto R&J Transport Service Inc. | Despacho 24/7 (407) 595-9726 | Orlando, FL")
-    desc = t("Call (407) 595-9726 for 24-hour heavy towing or request a freight quote. Visit us at 4980 Patch Rd, Orlando, FL 32822.",
-             "Llame al (407) 595-9726 para grúa pesada 24 horas o solicite una cotización de carga. Visítenos en 4980 Patch Rd, Orlando, FL 32822.")
+    title = t("Contact R&J Transport Service Inc. | Dispatch (407) 595-9726 | Orlando, FL",
+              "Contacto R&J Transport Service Inc. | Despacho (407) 595-9726 | Orlando, FL")
+    desc = t("Call (407) 595-9726 for heavy towing or request a freight quote. Visit us at 4980 Patch Rd, Orlando, FL 32822.",
+             "Llame al (407) 595-9726 para grúa pesada o solicite una cotización de carga. Visítenos en 4980 Patch Rd, Orlando, FL 32822.")
     cp = {"@context": "https://schema.org", "@type": "ContactPage", "url": abs_url(url("contact", lang)), "about": {"@id": ORG_ID}}
     write(url("contact", lang), shell(lang, "contact", title, desc, body, [cp, breadcrumb_schema(crumbs)]))
 

@@ -3,7 +3,7 @@
 Bilingual (EN/ES) static website for **R&J Transport Service Inc** — heavy towing and freight trucking in Orlando, FL since 2004.
 
 - **Address:** 4980 Patch Rd, Orlando, FL 32822
-- **Phone:** (407) 595-9726 · 24 hour service
+- **Phone:** (407) 595-9726 · Regular hours 8:00 AM–5:00 PM (after-hours emergencies: call to check availability; higher rate)
 - **Email:** rjtransportusa@gmail.com · **USDOT:** 1328058
 - **Service area:** all of Florida, neighboring states (GA, AL) and further north (Carolinas, Tennessee)
 
