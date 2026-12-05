@@ -46,12 +46,13 @@ SITE = {
     "google_write_review_url": "https://maps.app.goo.gl/pThtAwe5QoyDAcdh6",
 }
 BUILD_DATE = date.today().isoformat()
+BRAND_SHORT = "R&J Transport Service"
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def _ver(path):
     with open(os.path.join(_ROOT, path), "rb") as f:
         return hashlib.sha1(f.read()).hexdigest()[:10]
 CSS_V, JS_V = _ver("assets/site.css"), _ver("assets/site.js")
-MAPS_URL = "https://www.google.com/maps/search/?api=1&query=" + "4980+Patch+Rd+Orlando+FL+32822"
+MAPS_URL = SITE["google_reviews_url"]  # Google Business Profile: links the site to the Maps listing (directions are one tap away)
 
 # ---------------------------------------------------------------------------
 # Routes: page key -> path per language (trailing slash = folder/index.html)
@@ -188,6 +189,7 @@ def business_schema(lang):
         "@id": ORG_ID,
         "name": SITE["name"],
         "legalName": SITE["legal"],
+        "alternateName": ["R&J Transport Service", "R&J Transport", "RJ Transport Service"],
         "url": SITE["domain"] + "/",
         "logo": SITE["domain"] + "/img/logo.png",
         "image": [SITE["domain"] + "/img/yard-wrecker.jpg", SITE["domain"] + "/img/wrecker.jpg", SITE["domain"] + "/img/orlando-yard.jpg", SITE["domain"] + "/img/tow-semi-front-lift.jpg", SITE["domain"] + "/img/wrecker-road.jpg", SITE["domain"] + "/img/rental-unit-towing.jpg"],
@@ -204,7 +206,8 @@ def business_schema(lang):
                                       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
                                       "opens": "08:00", "closes": "17:00"},
         "areaServed": [{"@type": "State", "name": n} for n in area_names],
-        "hasMap": MAPS_URL,
+        "hasMap": SITE["google_reviews_url"],
+        "sameAs": [SITE["google_reviews_url"]],
         "identifier": {"@type": "PropertyValue", "propertyID": "USDOT", "value": SITE["usdot"]},
         "knowsLanguage": ["en", "es"],
         "makesOffer": [
@@ -564,6 +567,9 @@ def hero_img(name, eager=False):
 # Page shell
 # ---------------------------------------------------------------------------
 def shell(lang, key, title, desc, body, schemas=(), og_image="/img/yard-wrecker.jpg", og_type="website"):
+    # Short brand suffix: keeps titles near Google's ~60-char display limit and matches
+    # searches for "R&J Transport Service" without "Inc.".
+    title = title.replace(" | R&J Transport Service Inc.", " | " + BRAND_SHORT)
     path = url(key, lang)
     other = "es" if lang == "en" else "en"
     ui = UI[lang]
@@ -660,7 +666,7 @@ def write(path, html):
 # Pages
 # ---------------------------------------------------------------------------
 LANES = [  # approx. driving miles from Orlando
-    ("Tampa", "FL", 85, "tampa"), ("Jacksonville", "FL", 140, "jacksonville"), ("Miami", "FL", 235, "miami"),
+    ("Kissimmee", "FL", 20, "kissimmee"), ("Sanford", "FL", 30, "sanford"), ("Tampa", "FL", 85, "tampa"), ("Jacksonville", "FL", 140, "jacksonville"), ("Miami", "FL", 235, "miami"),
     ("Tallahassee", "FL", 255, None), ("Savannah", "GA", 280, "southeast"), ("Atlanta", "GA", 440, "southeast"),
     ("Charlotte", "NC", 525, "southeast"), ("Nashville", "TN", 685, "southeast"),
 ]
@@ -698,7 +704,7 @@ def page_home(lang):
   <div class="wrap"><div class="hero-inner">
     <div>
       <span class="kicker">{t('Orlando, Florida · Since 2004', 'Orlando, Florida · Desde 2004')}</span>
-      <h1><span class="thin">{t('Heavy towing &amp; freight trucking', 'Grúa pesada y transporte de carga')}</span>{t('Built to move <span class="red-text">heavy</span>. Built to last.', 'Hechos para mover lo <span class="red-text">pesado</span>. Hechos para durar.')}</h1>
+      <h1><span class="thin">{t('Heavy towing &amp; freight trucking', 'Grúa pesada y transporte de carga')}</span> {t('Built to move <span class="red-text">heavy</span>. Built to last.', 'Hechos para mover lo <span class="red-text">pesado</span>. Hechos para durar.')}</h1>
       <p class="lede">{t(f'Since 2004, R&amp;J Transport Service Inc. has moved freight for companies across Florida and the Southeast, and gotten heavy trucks back on the road.', f'Desde 2004, R&amp;J Transport Service Inc. ha movido carga para empresas en Florida y el Sureste — y ha puesto camiones pesados de vuelta en la carretera.')}</p>
       <div class="ctas">{call_btn(lang)}{quote_link(lang, label=t('Get a Freight Quote', 'Cotizar un Flete'), mode='freight')}</div>
     </div>
@@ -794,8 +800,8 @@ def page_home(lang):
 
 {quote_section(lang, 'freight')}
 """
-    title = t("Heavy Towing & Freight Trucking in Orlando, FL | Since 2004 | R&J Transport Service Inc.",
-              "Servicio de Grúa Pesada y Transporte de Carga en Orlando, FL | Desde 2004 | R&J Transport Service Inc.")
+    title = t("Heavy Towing & Freight Trucking in Orlando, FL | R&J Transport Service",
+              "Grúa Pesada y Transporte de Carga en Orlando, FL | R&J Transport Service")
     desc = t("Heavy towing and contract freight trucking from Orlando, FL since 2004. Serving all of Florida, the Southeast and beyond. Call (407) 595-9726.",
              "Grúa pesada y transporte de carga por contrato desde Orlando, FL desde 2004. Toda Florida, el Sureste y más allá. Llame al (407) 595-9726.")
     write(url("home", lang), shell(lang, "home", title, desc, body, [faq_schema(faqs)]))
@@ -877,8 +883,8 @@ def page_towing(lang):
 """
     title = t("Towing Service in Orlando, FL | Heavy-Duty Tow Truck | R&J Transport Service Inc.",
               "Servicio de Grúa en Orlando, FL | Grúa Pesada | R&J Transport Service Inc.")
-    desc = t("Towing service in Orlando: heavy-duty tow trucks for semis, tractor-trailers, buses, box trucks and heavy equipment. Accident recovery and long-distance tows. Call (407) 595-9726.",
-             "Servicio de grúa en Orlando: grúas pesadas para semis, tractocamiones, autobuses, camiones caja y equipo pesado. Rescate en accidentes y larga distancia. Llame al (407) 595-9726.")
+    desc = t("Heavy-duty towing in Orlando for semis, tractor-trailers, buses and heavy equipment. Accident recovery and long-distance tows. Call (407) 595-9726.",
+             "Servicio de grúa en Orlando: grúas pesadas para semis, tractocamiones, autobuses y equipo pesado. Accidentes y larga distancia. Llame al (407) 595-9726.")
     svc = service_schema(t("Heavy Duty Towing & Recovery", "Grúa Pesada y Rescate"), desc, url("towing", lang),
                          ["Orlando, FL", "Central Florida", "Florida"], lang, "Heavy duty towing")
     write(url("towing", lang), shell(lang, "towing", title, desc, body, [svc, breadcrumb_schema(crumbs), faq_schema(faqs)]))
@@ -951,10 +957,10 @@ def page_freight(lang):
 {related_services(lang, 'freight')}
 {quote_section(lang, 'freight', title=t('Quote your lanes', 'Cotice sus rutas'), intro=t('Send your lanes, weekly volume and freight type. We reply with a rate and a capacity plan.', 'Envíe sus rutas, volumen semanal y tipo de carga. Le respondemos con tarifa y plan de capacidad.'))}
 """
-    title = t("Freight Trucking & Dedicated Contract Hauling | Orlando, Florida & Southeast | R&J Transport Service Inc.",
-              "Transporte de Carga y Rutas Dedicadas por Contrato | Orlando, Florida y Sureste | R&J Transport Service Inc.")
-    desc = t("Asset-based freight carrier in Orlando since 2004. Dedicated lanes, recurring contracts, general freight, steel, intermodal drayage. Florida, Southeast and northbound. Get a quote.",
-             "Transportista con equipo propio en Orlando desde 2004. Rutas dedicadas, contratos recurrentes, carga general, acero, drayage intermodal. Florida, Sureste y al norte. Cotice.")
+    title = t("Freight Trucking & Contract Hauling in Florida | R&J Transport Service Inc.",
+              "Transporte de Carga por Contrato en Florida | R&J Transport Service Inc.")
+    desc = t("Asset-based freight carrier in Orlando since 2004. Dedicated lanes and recurring contracts across Florida, the Southeast and northbound. Get a quote.",
+             "Transportista con equipo propio en Orlando desde 2004. Rutas dedicadas y contratos recurrentes en Florida, el Sureste y al norte. Pida su cotización.")
     svc = service_schema(t("Freight Trucking & Contract Hauling", "Transporte de Carga por Contrato"), desc, url("freight", lang),
                          ["Florida", "Georgia", "Alabama", "South Carolina", "North Carolina", "Tennessee"], lang, "Freight trucking")
     write(url("freight", lang), shell(lang, "freight", title, desc, body, [svc, breadcrumb_schema(crumbs), faq_schema(faqs)], og_image="/img/cargo-trees.jpg"))
@@ -982,10 +988,10 @@ def page_areas(lang):
 {cta_band(lang)}
 {quote_section(lang, 'freight')}
 """
-    title = t("Service Areas | Heavy Towing & Freight Across Florida and the Southeast | R&J Transport Service Inc.",
-              "Áreas de Servicio | Grúa Pesada y Carga en Florida y el Sureste | R&J Transport Service Inc.")
-    desc = t("R&J Transport Service Inc. serves Orlando, Tampa, Miami, Jacksonville, all of Florida, Georgia, Alabama, the Carolinas and Tennessee with heavy towing and freight trucking.",
-             "R&J Transport Service Inc. atiende Orlando, Tampa, Miami, Jacksonville, toda Florida, Georgia, Alabama, las Carolinas y Tennessee con grúa pesada y transporte de carga.")
+    title = t("Service Areas: Towing & Freight in Florida | R&J Transport Service Inc.",
+              "Áreas de Servicio: Grúa y Carga en Florida | R&J Transport Service Inc.")
+    desc = t("Heavy towing and freight trucking from Orlando to Kissimmee, Sanford, Tampa, Miami, Jacksonville, all of Florida and the Southeast.",
+             "Grúa pesada y transporte de carga desde Orlando a Kissimmee, Sanford, Tampa, Miami, Jacksonville, toda Florida y el Sureste.")
     write(url("areas", lang), shell(lang, "areas", title, desc, body, [breadcrumb_schema(crumbs)]))
 
 
@@ -1018,6 +1024,7 @@ def page_area(lang, a):
   <div class="sec-head single"><span class="kicker">FAQ</span><h2>{escape(a['name'][lang])}</h2></div>
   {faq_block(c['faqs'])}
 </div></section>
+{related_services(lang)}
 {quote_section(lang, 'freight')}
 """
     svc = {"@context": "https://schema.org", "@type": "Service", "name": c["title"], "url": abs_url(url(key, lang)),
