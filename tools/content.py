@@ -54,6 +54,104 @@ AREAS = [
         },
     },
     {
+        "key": "kissimmee",
+        "slug": {"en": "kissimmee-fl", "es": "kissimmee-fl"},
+        "name": {"en": "Kissimmee & Osceola County", "es": "Kissimmee y el Condado Osceola"},
+        "short": {"en": "Kissimmee", "es": "Kissimmee"},
+        "card": {"en": "About 20 miles south of our yard. Heavy towing on US-192, the Turnpike and SR 417, and local freight across Osceola County.",
+                 "es": "A unas 20 millas al sur de nuestro patio. Grúa pesada en la US-192, el Turnpike y la SR 417, y carga local en el condado Osceola."},
+        "schema_areas": ["Kissimmee, FL", "St. Cloud, FL", "Osceola County, FL", "Celebration, FL", "Poinciana, FL"],
+        "content": {
+            "en": {
+                "title": "Heavy Towing & Semi Truck Towing in Kissimmee, FL | R&J Transport Service Inc.",
+                "desc": "Heavy-duty towing for semis, buses and equipment in Kissimmee, St. Cloud and Osceola County, plus local freight. Orlando yard since 2004. (407) 595-9726.",
+                "kicker": "Kissimmee, FL · Osceola County",
+                "h1": 'Heavy Towing in <span class="red-text">Kissimmee</span> &amp; Osceola County',
+                "lede": "Kissimmee is about 20 miles south of our yard at 4980 Patch Rd in Orlando. Our heavy wreckers and trucks work Osceola County every week.",
+                "tow_h": "Semi truck &amp; heavy towing in Kissimmee",
+                "tow_p": ["We tow tractor-trailers, box trucks, buses, dump trucks and heavy equipment along US-192, John Young Parkway, SR 417, the Florida Turnpike and the I-4 interchanges near Celebration.",
+                          "Trucks that break down around the warehouses and job sites of Osceola County can be towed to your shop, a dealer or your terminal. Call dispatch with the exact location and where the unit needs to go."],
+                "fr_h": "Local freight in Osceola County",
+                "fr_p": ["Kissimmee and St. Cloud keep growing, and construction companies, distributors and suppliers need reliable trucks to move material and freight in and out of the area.",
+                         "We run local moves and recurring routes between Kissimmee, Orlando and the rest of Florida, with one dispatcher as your point of contact."],
+                "cov_h": "Kissimmee, St. Cloud &amp; south Orlando",
+                "cov_p": "All of Osceola County and the corridors that connect it to Orlando: US-192, US-441, John Young Parkway, SR 417 and the Turnpike.",
+                "places": ["Kissimmee", "St. Cloud", "Celebration", "Poinciana", "Buenaventura Lakes", "Hunters Creek", "Four Corners", "Narcoossee", "Harmony", "Campbell"],
+                "faqs": [("How far is Kissimmee from your yard?", "About 20 road miles. Our yard is at 4980 Patch Rd in southeast Orlando, with quick access to SR 417 and the Turnpike."),
+                         ("Do you tow semi trucks in Kissimmee?", "Yes. We tow tractor-trailers, buses, box trucks and heavy equipment in Kissimmee, St. Cloud and the rest of Osceola County. Regular hours are 8:00 AM–5:00 PM; after 5:00 PM, call (407) 595-9726 to check emergency availability."),
+                         ("Can you rent a fifth wheel wrecker unit in Kissimmee?", "Yes. Our portable fifth wheel wrecker unit is available with or without an operator in Kissimmee and across Central Florida.")],
+            },
+            "es": {
+                "title": "Grúa Pesada y Remolque de Camiones en Kissimmee, FL | R&J Transport Service Inc.",
+                "desc": "Grúa pesada para semis, autobuses y equipo en Kissimmee, St. Cloud y el condado Osceola, y carga local. Patio en Orlando desde 2004. (407) 595-9726.",
+                "kicker": "Kissimmee, FL · Condado Osceola",
+                "h1": 'Grúa Pesada en <span class="red-text">Kissimmee</span> y el Condado Osceola',
+                "lede": "Kissimmee está a unas 20 millas al sur de nuestro patio en 4980 Patch Rd, Orlando. Nuestras grúas pesadas y camiones trabajan en el condado Osceola cada semana.",
+                "tow_h": "Grúa para camiones y semis en Kissimmee",
+                "tow_p": ["Remolcamos tractocamiones, camiones caja, autobuses, volteos y equipo pesado en la US-192, la John Young Parkway, la SR 417, el Florida Turnpike y las salidas de la I-4 cerca de Celebration.",
+                          "Si un camión se avería cerca de los almacenes y obras del condado Osceola, lo llevamos a su taller, al concesionario o a su terminal. Llame al despacho con la ubicación exacta y el destino."],
+                "fr_h": "Carga local en el condado Osceola",
+                "fr_p": ["Kissimmee y St. Cloud siguen creciendo, y las constructoras, distribuidores y proveedores necesitan camiones confiables para mover material y carga dentro y fuera del área.",
+                         "Hacemos movimientos locales y rutas recurrentes entre Kissimmee, Orlando y el resto de Florida, con un solo despachador como su contacto."],
+                "cov_h": "Kissimmee, St. Cloud y el sur de Orlando",
+                "cov_p": "Todo el condado Osceola y las vías que lo conectan con Orlando: US-192, US-441, John Young Parkway, SR 417 y el Turnpike.",
+                "places": ["Kissimmee", "St. Cloud", "Celebration", "Poinciana", "Buenaventura Lakes", "Hunters Creek", "Four Corners", "Narcoossee", "Harmony", "Campbell"],
+                "faqs": [("¿Qué tan lejos está Kissimmee de su patio?", "Unas 20 millas por carretera. Nuestro patio está en 4980 Patch Rd, en el sureste de Orlando, con acceso rápido a la SR 417 y al Turnpike."),
+                         ("¿Remolcan camiones semi en Kissimmee?", "Sí. Remolcamos tractocamiones, autobuses, camiones caja y equipo pesado en Kissimmee, St. Cloud y todo el condado Osceola. Horario regular: 8:00 a. m.–5:00 p. m.; después de las 5:00 p. m., llame al (407) 595-9726 para confirmar disponibilidad de emergencia."),
+                         ("¿Rentan la grúa de quinta rueda en Kissimmee?", "Sí. Nuestra unidad portátil de quinta rueda se renta con o sin operador en Kissimmee y en toda Florida Central.")],
+            },
+        },
+    },
+    {
+        "key": "sanford",
+        "slug": {"en": "sanford-fl", "es": "sanford-fl"},
+        "name": {"en": "Sanford & Seminole County", "es": "Sanford y el Condado Seminole"},
+        "short": {"en": "Sanford", "es": "Sanford"},
+        "card": {"en": "About 30 miles north via SR 417. Heavy towing on I-4 and SR 417, and freight for Seminole County distributors.",
+                 "es": "A unas 30 millas al norte por la SR 417. Grúa pesada en la I-4 y la SR 417, y carga para distribuidores del condado Seminole."},
+        "schema_areas": ["Sanford, FL", "Seminole County, FL", "Lake Mary, FL", "Oviedo, FL", "Longwood, FL", "Altamonte Springs, FL"],
+        "content": {
+            "en": {
+                "title": "Heavy Towing & Freight Trucking in Sanford, FL | R&J Transport Service Inc.",
+                "desc": "Heavy-duty towing and freight trucking in Sanford, Lake Mary, Oviedo and Seminole County. Semis, buses, equipment. Orlando yard since 2004. (407) 595-9726.",
+                "kicker": "Sanford, FL · Seminole County",
+                "h1": 'Heavy Towing &amp; Freight in <span class="red-text">Sanford</span>',
+                "lede": "Sanford is about 30 miles north of our Orlando yard by SR 417. We tow heavy trucks and run freight across Seminole County.",
+                "tow_h": "Heavy towing in Sanford &amp; Seminole County",
+                "tow_p": ["We tow tractor-trailers, buses, dump trucks and heavy equipment on I-4 between Altamonte Springs and the St. Johns River, on SR 417, US-17/92 and SR 46.",
+                          "A disabled truck near the Sanford industrial areas or the airport can be towed to your shop, a dealer or your terminal. Give dispatch the location, direction and destination."],
+                "fr_h": "Freight to and from Seminole County",
+                "fr_p": ["Seminole County is home to distributors, manufacturers and builders that ship across Florida. We run local freight and recurring lanes from Sanford to Orlando, Jacksonville, Tampa and further north.",
+                         "Companies with steady volume can set up a dedicated schedule with the same dispatcher every time."],
+                "cov_h": "Sanford, Lake Mary &amp; north Orlando",
+                "cov_p": "All of Seminole County and the I-4 corridor north toward Volusia County.",
+                "places": ["Sanford", "Lake Mary", "Heathrow", "Longwood", "Winter Springs", "Oviedo", "Altamonte Springs", "Casselberry", "Geneva", "Chuluota", "DeBary", "Deltona"],
+                "faqs": [("How far is Sanford from your yard?", "About 30 road miles via SR 417 from our yard at 4980 Patch Rd, Orlando."),
+                         ("Do you tow heavy trucks on I-4 near Sanford?", "Yes. We tow semis, buses and heavy equipment on I-4, SR 417 and the roads of Seminole County. Regular hours are 8:00 AM–5:00 PM; after 5:00 PM, call (407) 595-9726 to check emergency availability."),
+                         ("Do you run freight out of Sanford?", "Yes. We handle local moves and recurring freight lanes from Sanford and Seminole County to the rest of Florida and the Southeast.")],
+            },
+            "es": {
+                "title": "Grúa Pesada y Transporte de Carga en Sanford, FL | R&J Transport Service Inc.",
+                "desc": "Grúa pesada y transporte de carga en Sanford, Lake Mary, Oviedo y el condado Seminole. Semis, autobuses, equipo. Patio en Orlando desde 2004. (407) 595-9726.",
+                "kicker": "Sanford, FL · Condado Seminole",
+                "h1": 'Grúa Pesada y Carga en <span class="red-text">Sanford</span>',
+                "lede": "Sanford está a unas 30 millas al norte de nuestro patio en Orlando por la SR 417. Remolcamos camiones pesados y movemos carga en todo el condado Seminole.",
+                "tow_h": "Grúa pesada en Sanford y el condado Seminole",
+                "tow_p": ["Remolcamos tractocamiones, autobuses, volteos y equipo pesado en la I-4 entre Altamonte Springs y el río St. Johns, en la SR 417, la US-17/92 y la SR 46.",
+                          "Si un camión se avería cerca de las zonas industriales de Sanford o del aeropuerto, lo llevamos a su taller, al concesionario o a su terminal. Dele al despacho la ubicación, el sentido y el destino."],
+                "fr_h": "Carga desde y hacia el condado Seminole",
+                "fr_p": ["En el condado Seminole hay distribuidores, fabricantes y constructoras que envían carga a toda Florida. Hacemos carga local y rutas recurrentes desde Sanford hacia Orlando, Jacksonville, Tampa y más al norte.",
+                         "Las empresas con volumen constante pueden armar un horario dedicado con el mismo despachador siempre."],
+                "cov_h": "Sanford, Lake Mary y el norte de Orlando",
+                "cov_p": "Todo el condado Seminole y el corredor de la I-4 hacia el norte, rumbo al condado Volusia.",
+                "places": ["Sanford", "Lake Mary", "Heathrow", "Longwood", "Winter Springs", "Oviedo", "Altamonte Springs", "Casselberry", "Geneva", "Chuluota", "DeBary", "Deltona"],
+                "faqs": [("¿Qué tan lejos está Sanford de su patio?", "Unas 30 millas por carretera vía la SR 417 desde nuestro patio en 4980 Patch Rd, Orlando."),
+                         ("¿Remolcan camiones pesados en la I-4 cerca de Sanford?", "Sí. Remolcamos semis, autobuses y equipo pesado en la I-4, la SR 417 y las vías del condado Seminole. Horario regular: 8:00 a. m.–5:00 p. m.; después de las 5:00 p. m., llame al (407) 595-9726 para confirmar disponibilidad de emergencia."),
+                         ("¿Mueven carga desde Sanford?", "Sí. Hacemos movimientos locales y rutas de carga recurrentes desde Sanford y el condado Seminole hacia el resto de Florida y el Sureste.")],
+            },
+        },
+    },
+    {
         "key": "tampa",
         "slug": {"en": "tampa-fl", "es": "tampa-fl"},
         "name": {"en": "Tampa Bay", "es": "Tampa Bay"},
@@ -229,7 +327,7 @@ AREAS = [
                          ("Do you bring disabled trucks back to Florida?", "Yes. We handle long-distance heavy transport of trucks, buses and equipment between the Southeast and Florida.")],
             },
             "es": {
-                "title": "Transporte de Carga de Florida a Georgia, Alabama y las Carolinas | R&J Transport Service Inc.",
+                "title": "Carga de Florida a Georgia y las Carolinas | R&J Transport Service Inc.",
                 "desc": "Rutas de carga interestatales desde Orlando a Georgia, Alabama, las Carolinas y Tennessee por la I-75 y la I-95. Transporte por contrato y traslado pesado desde 2004.",
                 "kicker": "Fuera del estado · I-75 e I-95 al norte",
                 "h1": 'De Florida al <span class="red-text">Sureste</span> y Más Allá',
@@ -255,6 +353,54 @@ AREAS = [
 # Blog posts (HTML bodies). Keep facts general and accurate; no invented stats.
 # ---------------------------------------------------------------------------
 BLOG_POSTS = [
+    {
+        "key": "fifth-wheel",
+        "date": "2026-12-05",
+        "img": "rental-unit-towing",
+        "mode": "freight",
+        "slug": {"en": "what-is-a-fifth-wheel-wrecker-rental", "es": "que-es-una-grua-de-quinta-rueda"},
+        "category": {"en": "Wrecker unit rental", "es": "Renta de grúa"},
+        "title": {"en": "What Is a Fifth Wheel Wrecker, and When Does Renting One Make Sense?",
+                  "es": "¿Qué es una grúa de quinta rueda y cuándo conviene rentarla?"},
+        "seo_title": {"en": "What Is a Fifth Wheel Wrecker? Rental Guide (Orlando) | R&J Transport Service Inc.",
+                      "es": "¿Qué es una Grúa de Quinta Rueda? Guía de Renta en Orlando | R&J Transport Service Inc."},
+        "excerpt": {"en": "A plain-English guide to the portable wrecker unit that turns a semi tractor into a tow truck: how it works, who rents it, and with or without an operator.",
+                    "es": "Una guía sencilla sobre la unidad portátil que convierte un tractocamión en grúa: cómo funciona, quién la renta y si conviene con o sin operador."},
+        "body": {
+            "en": """
+<p>Fleet managers and shop owners in Central Florida often ask us about one piece of equipment: the <strong>fifth wheel wrecker</strong>. It is a simple idea that can save a lot of time when a truck needs to be moved and a full heavy wrecker is more than the job calls for.</p>
+<h3>What it is</h3>
+<p>A fifth wheel wrecker is a <strong>portable towing unit</strong> that couples into the fifth wheel of a semi tractor, the same place a trailer hooks up. Once it is locked in, its arm reaches under the front of a disabled truck and lifts it. The tractor becomes a tow truck.</p>
+<p>It is not a construction crane. It has no boom and no outriggers, and it does not lift materials or loads. It lifts and tows trucks.</p>
+<h3>Who uses one</h3>
+<ul><li><strong>Fleets</strong> that need to move a truck that won't start from the yard to the shop.</li><li><strong>Repair shops and dealers</strong> moving units between locations.</li><li><strong>Yards and terminals</strong> that reposition disabled trucks.</li><li><strong>Companies with a one-time job</strong>, such as moving an old truck that has been sitting for years.</li></ul>
+<h3>With or without an operator?</h3>
+<p>You can rent the unit two ways. <a href="/crane-rental-with-operator-orlando/">With an operator</a>, an experienced R&amp;J driver runs the tow from start to finish. That is the best choice if nobody on your team has used one before.</p>
+<p><a href="/crane-rental-without-operator-orlando/">Without an operator</a>, your own trained driver runs it with your semi tractor. Dispatch explains the requirements before you book.</p>
+<h3>When a heavy wrecker is the better call</h3>
+<p>For an accident, a loaded trailer, a rollover or a truck stuck off the road, you need a full <a href="/heavy-towing/">heavy-duty towing</a> service, not a rental. If you are not sure which one fits, call dispatch and describe the job.</p>
+<h3>What to have ready when you call</h3>
+<ul><li>Type of truck to be moved and its condition</li><li>Pickup location and destination</li><li>Dates you need it, and whether it is a one-time job or recurring</li><li>With or without operator, and the tractor you will use</li></ul>
+<p>R&amp;J Transport Service Inc. has worked out of Orlando since 2004. See photos of the unit on our <a href="/portable-crane-rental-orlando/">fifth wheel wrecker rental</a> page, or call <a href="tel:+14075959726">(407) 595-9726</a> for availability and a price before you book.</p>
+""",
+            "es": """
+<p>Gerentes de flota y dueños de talleres en Florida Central nos preguntan mucho por un equipo en particular: la <strong>grúa de quinta rueda</strong>. Es una idea sencilla que ahorra mucho tiempo cuando hay que mover un camión y una grúa pesada completa es más de lo que el trabajo necesita.</p>
+<h3>Qué es</h3>
+<p>La grúa de quinta rueda es una <strong>unidad portátil de remolque</strong> que se acopla a la quinta rueda de un tractocamión, el mismo lugar donde se engancha un tráiler. Una vez asegurada, su brazo entra por debajo del frente del camión averiado y lo levanta. El tractocamión se convierte en grúa.</p>
+<p>No es una grúa de construcción. No tiene pluma ni estabilizadores, y no levanta materiales ni cargas. Levanta y remolca camiones.</p>
+<h3>Quién la usa</h3>
+<ul><li><strong>Flotas</strong> que necesitan llevar un camión que no arranca del patio al taller.</li><li><strong>Talleres y concesionarios</strong> que mueven unidades entre locales.</li><li><strong>Patios y terminales</strong> que reubican camiones averiados.</li><li><strong>Empresas con un trabajo puntual</strong>, como mover un camión viejo que lleva años parado.</li></ul>
+<h3>¿Con o sin operador?</h3>
+<p>La unidad se renta de dos formas. <a href="/es/renta-de-grua-con-operador-orlando/">Con operador</a>, un chofer con experiencia de R&amp;J hace el remolque de principio a fin. Es lo mejor si nadie en su equipo la ha usado antes.</p>
+<p><a href="/es/renta-de-grua-sin-operador-orlando/">Sin operador</a>, su propio chofer capacitado la maneja con su tractocamión. El despacho le explica los requisitos antes de reservar.</p>
+<h3>Cuándo es mejor una grúa pesada</h3>
+<p>Para un accidente, un tráiler cargado, una volcadura o un camión atascado fuera de la vía, necesita un <a href="/es/grua-pesada/">servicio de grúa pesada</a> completo, no una renta. Si no está seguro de cuál le conviene, llame al despacho y describa el trabajo.</p>
+<h3>Qué tener a mano cuando llame</h3>
+<ul><li>Tipo de camión a mover y en qué estado está</li><li>Lugar de recogida y destino</li><li>Fechas en que la necesita, y si es un trabajo puntual o recurrente</li><li>Con o sin operador, y el tractocamión que va a usar</li></ul>
+<p>R&amp;J Transport Service Inc. trabaja desde Orlando desde 2004. Vea fotos de la unidad en nuestra página de <a href="/es/renta-de-grua-orlando/">renta de grúa de quinta rueda</a>, o llame al <a href="tel:+14075959726">(407) 595-9726</a> para confirmar disponibilidad y precio antes de reservar.</p>
+""",
+        },
+    },
     {
         "key": "breakdown",
         "date": "2026-11-13",
@@ -480,8 +626,8 @@ SERVICES = [
         "nav": {"en": "Fifth wheel wrecker rental", "es": "Renta de grúa de quinta rueda"},
         "content": {
             "en": {
-                "title": "Fifth Wheel Wrecker Rental in Orlando, FL | Portable Wrecker Unit | R&J Transport Service Inc.",
-                "desc": "Rent a portable fifth wheel wrecker unit in Orlando. It couples to a semi tractor's fifth wheel to lift and tow trucks. With or without operator. Call (407) 595-9726.",
+                "title": "Fifth Wheel Wrecker Rental in Orlando, FL | R&J Transport Service Inc.",
+                "desc": "Rent a portable fifth wheel wrecker unit in Orlando. It couples to a semi tractor to lift and tow trucks. With or without operator. (407) 595-9726.",
                 "kicker": "Fifth wheel wrecker rental · Orlando, FL",
                 "h1": '<span class="red-text">Fifth Wheel Wrecker Rental</span> in Orlando',
                 "lede": "Rent our portable wrecker unit, a towing attachment that couples to the fifth wheel of a semi tractor. With an experienced R&amp;J operator, or without operator if your driver is trained to use it. Call (407) 595-9726.",
@@ -512,8 +658,8 @@ SERVICES = [
                 ],
             },
             "es": {
-                "title": "Renta de Grúa de Quinta Rueda en Orlando, FL | Unidad Portátil | R&J Transport Service Inc.",
-                "desc": "Renta de grúa portátil de quinta rueda en Orlando: se acopla a la quinta rueda de un tractocamión para levantar y remolcar camiones. Con o sin operador. Llame al (407) 595-9726.",
+                "title": "Renta de Grúa de Quinta Rueda en Orlando, FL | R&J Transport Service Inc.",
+                "desc": "Renta de grúa portátil de quinta rueda en Orlando: se acopla al tractocamión para levantar y remolcar camiones. Con o sin operador. (407) 595-9726.",
                 "kicker": "Grúa de quinta rueda · Orlando, FL",
                 "h1": '<span class="red-text">Renta de Grúa de Quinta Rueda</span> en Orlando',
                 "lede": "Rente nuestra unidad portátil de remolque, una gruita que se acopla a la quinta rueda de un tractocamión. Con un operador de R&amp;J con experiencia, o sin operador si su chofer está capacitado para usarla. Llame al (407) 595-9726.",
@@ -696,8 +842,8 @@ SERVICES = [
         "nav": {"en": "Wrecker unit rental in Central Florida", "es": "Grúa de quinta rueda en Florida Central"},
         "content": {
             "en": {
-                "title": "Fifth Wheel Wrecker Rental in Central Florida | Kissimmee, Sanford, Lakeland | R&J Transport Service Inc.",
-                "desc": "Portable fifth wheel wrecker unit rental across Central Florida: Orlando, Kissimmee, Sanford, Lake Nona, Lakeland, Daytona Beach and more. With or without operator. Call (407) 595-9726.",
+                "title": "Fifth Wheel Wrecker Rental in Central Florida | R&J Transport Service Inc.",
+                "desc": "Portable fifth wheel wrecker rental across Central Florida: Kissimmee, Sanford, Lakeland, Daytona and more. With or without operator. (407) 595-9726.",
                 "kicker": "Wrecker unit rental · Central Florida",
                 "h1": '<span class="red-text">Fifth Wheel Wrecker Rental</span> in Central Florida',
                 "lede": "From our yard in southeast Orlando we bring the portable wrecker unit to jobs across Central Florida, with an R&amp;J operator or without operator. Call (407) 595-9726.",
@@ -728,8 +874,8 @@ SERVICES = [
                 ],
             },
             "es": {
-                "title": "Renta de Grúa de Quinta Rueda en Florida Central | Kissimmee, Sanford, Lakeland | R&J Transport Service Inc.",
-                "desc": "Renta de grúa portátil de quinta rueda en Florida Central: Orlando, Kissimmee, Sanford, Lake Nona, Lakeland, Daytona Beach y más. Con o sin operador. Llame al (407) 595-9726.",
+                "title": "Renta de Grúa de Quinta Rueda en Florida Central | R&J Transport Service Inc.",
+                "desc": "Renta de grúa portátil de quinta rueda en Florida Central: Kissimmee, Sanford, Lakeland, Daytona y más. Con o sin operador. (407) 595-9726.",
                 "kicker": "Grúa de quinta rueda · Florida Central",
                 "h1": '<span class="red-text">Renta de Grúa de Quinta Rueda</span> en Florida Central',
                 "lede": "Desde nuestro patio en el sureste de Orlando llevamos la unidad portátil de remolque a trabajos en toda Florida Central, con operador de R&amp;J o sin operador. Llame al (407) 595-9726.",
@@ -768,7 +914,7 @@ SERVICES = [
         "nav": {"en": "Freight trucking in Orlando", "es": "Servicio de carga en Orlando"},
         "content": {
             "en": {
-                "title": "Freight Trucking Service in Orlando, FL | Local & Contract Hauling | R&J Transport Service Inc.",
+                "title": "Freight Trucking Company in Orlando, FL | R&J Transport Service Inc.",
                 "desc": "Orlando freight trucking company since 2004: local deliveries, dedicated lanes and contract hauling across Florida and the Southeast. Get a quote: (407) 595-9726.",
                 "kicker": "Freight service · Orlando, FL",
                 "h1": '<span class="red-text">Freight Trucking</span> Service in Orlando',
@@ -787,7 +933,7 @@ SERVICES = [
                          ("How do I get a quote?", "Send your pickup, delivery, freight type and volume through the form below or call (407) 595-9726.")],
             },
             "es": {
-                "title": "Servicio de Carga en Orlando, FL | Transporte de Carga Local y por Contrato | R&J Transport Service Inc.",
+                "title": "Servicio de Carga en Orlando, FL | R&J Transport Service Inc.",
                 "desc": "Empresa de transporte de carga en Orlando desde 2004: entregas locales, rutas dedicadas y carga por contrato en Florida y el Sureste. Cotice: (407) 595-9726.",
                 "kicker": "Servicio de carga · Orlando, FL",
                 "h1": '<span class="red-text">Servicio de Carga</span> en Orlando',
