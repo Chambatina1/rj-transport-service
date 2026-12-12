@@ -243,6 +243,8 @@ a.lane:hover .city{color:var(--red)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
 .chips li{border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px;color:#d5dae0}
 .light .chips li{border-color:#cfcac0;color:var(--ink-text);background:#fff}
+.chips li a{color:inherit;text-decoration:underline;text-decoration-color:var(--red,#d0202a);text-underline-offset:3px}
+.chips li a:hover{color:var(--red,#d0202a)}
 
 /* Footer */
 .site-footer{background:#08090b;border-top:1px solid var(--line);padding:70px 0 120px;color:var(--muted);font-size:15.5px}
