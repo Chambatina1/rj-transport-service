@@ -263,6 +263,23 @@ def chips(items):
     return '<ul class="chips">' + "".join("<li>%s</li>" % i for i in items) + "</ul>"
 
 
+# Town name -> service-area page, so the coverage chips link to the local page.
+PLACE_AREA = {"Orlando": "orlando", "Kissimmee": "kissimmee", "Sanford": "sanford", "Apopka": "apopka",
+              "Winter Garden": "winter-garden", "Ocoee": "winter-garden", "Lakeland": "lakeland",
+              "Daytona Beach": "daytona", "Tampa": "tampa", "Jacksonville": "jacksonville", "Miami": "miami"}
+
+
+def place_chips(items, lang, current=None):
+    out = []
+    for i in items:
+        k = PLACE_AREA.get(i)
+        if k and k != current and ("area-" + k) in ROUTES:
+            out.append('<li><a href="%s">%s</a></li>' % (url("area-" + k, lang), i))
+        else:
+            out.append("<li>%s</li>" % i)
+    return '<ul class="chips">' + "".join(out) + "</ul>"
+
+
 def features(items):
     out = ['<div class="features">']
     for icon, h, p in items:
@@ -548,7 +565,7 @@ def page_hero(lang, crumbs, kicker, h1, lede, img="wrecker", ctas=None):
         '<nav aria-label="%s">%s</nav>'
         '<span class="kicker">%s</span><h1>%s</h1><p class="lede">%s</p>'
         '<div class="ctas">%s</div></div></div></div></section><div class="hazard"></div>'
-    ) % (hero_img(img, eager=True), t("Breadcrumb", "Ruta de navegación"), crumb_html, kicker, h1, lede, ctas)
+    ) % (hero_img(img, eager=True, lang=lang), t("Breadcrumb", "Ruta de navegación"), crumb_html, kicker, h1, lede, ctas)
 
 
 HERO_SIZES = {"wrecker": (1230, 1090), "hero-collage": (1920, 1080), "cargo-crate": (1400, 932), "cargo-trees": (1400, 932),
@@ -556,11 +573,24 @@ HERO_SIZES = {"wrecker": (1230, 1090), "hero-collage": (1920, 1080), "cargo-crat
               "rental-unit-towing": (1400, 1050)}
 
 
-def hero_img(name, eager=False):
+HERO_ALT = {
+    "wrecker": ("R&J Transport Service heavy-duty Kenworth wrecker in Orlando, FL", "Grúa pesada Kenworth de R&J Transport Service en Orlando, FL"),
+    "hero-collage": ("R&J Transport Service wreckers and freight trucks at work in Florida", "Grúas y camiones de carga de R&J Transport Service trabajando en Florida"),
+    "cargo-crate": ("Oversized wooden crate secured on an R&J gooseneck flatbed trailer", "Caja de madera sobredimensionada asegurada en un tráiler cuello de ganso de R&J"),
+    "cargo-trees": ("Tall decorative structures hauled on an R&J gooseneck trailer", "Estructuras decorativas altas en un tráiler cuello de ganso de R&J"),
+    "cargo-flatbed": ("Event structures strapped on an R&J flatbed trailer", "Estructuras para eventos amarradas en un tráiler de plataforma de R&J"),
+    "cargo-truck-haul": ("Semi tractor hauled on an R&J flatbed trailer", "Tractocamión transportado en un tráiler de plataforma de R&J"),
+    "fleet-kenworth": ("Kenworth tractor from the R&J Transport Service fleet at the Orlando yard", "Tractocamión Kenworth de la flota de R&J Transport Service en el patio de Orlando"),
+    "rental-unit-towing": ("Fifth wheel wrecker unit lifting the front of a truck, ready to tow", "Grúa de quinta rueda levantando el frente de un camión, lista para remolcarlo"),
+}
+
+
+def hero_img(name, eager=False, lang=None):
     w, h = HERO_SIZES[name]
+    alt = escape(HERO_ALT[name][0 if lang == "en" else 1]) if lang in ("en", "es") and name in HERO_ALT else ""
     return ('<picture><source type="image/webp" srcset="/img/%(n)s-sm.webp 900w, /img/%(n)s.webp %(w)dw" sizes="100vw">'
-            '<img class="hero-%(n)s" src="/img/%(n)s.jpg" alt="" width="%(w)d" height="%(h)d" %(load)s></picture>') % {
-        "n": name, "w": w, "h": h, "load": 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'}
+            '<img class="hero-%(n)s" src="/img/%(n)s.jpg" alt="%(alt)s" width="%(w)d" height="%(h)d" %(load)s></picture>') % {
+        "n": name, "w": w, "h": h, "alt": alt, "load": 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'}
 
 
 # ---------------------------------------------------------------------------
@@ -990,8 +1020,8 @@ def page_areas(lang):
 """
     title = t("Service Areas: Towing & Freight in Florida | R&J Transport Service Inc.",
               "Áreas de Servicio: Grúa y Carga en Florida | R&J Transport Service Inc.")
-    desc = t("Heavy towing and freight trucking from Orlando to Kissimmee, Sanford, Tampa, Miami, Jacksonville, all of Florida and the Southeast.",
-             "Grúa pesada y transporte de carga desde Orlando a Kissimmee, Sanford, Tampa, Miami, Jacksonville, toda Florida y el Sureste.")
+    desc = t("Heavy towing and freight trucking from Orlando to Kissimmee, Sanford, Apopka, Winter Garden, Lakeland, Daytona, Tampa, Miami, Jacksonville and the Southeast.",
+             "Grúa pesada y carga desde Orlando a Kissimmee, Sanford, Apopka, Winter Garden, Lakeland, Daytona, Tampa, Miami, Jacksonville y el Sureste.")
     write(url("areas", lang), shell(lang, "areas", title, desc, body, [breadcrumb_schema(crumbs)]))
 
 
@@ -1001,7 +1031,7 @@ def page_area(lang, a):
     crumbs = [(UI[lang]["home"], url("home", lang)), (t("Service Areas", "Áreas de Servicio"), url("areas", lang)), (a["name"][lang], url(key, lang))]
     c = a["content"][lang]
     others = "".join('<li><a href="%s">%s%s</a></li>' % (url("area-" + o["key"], lang), escape(o["name"][lang]), ic("arrow")) for o in AREAS if o["key"] != a["key"])
-    body = page_hero(lang, crumbs, c["kicker"], c["h1"], c["lede"], img="cargo-truck-haul")
+    body = page_hero(lang, crumbs, c["kicker"], c["h1"], c["lede"], img=a.get("hero", "cargo-truck-haul"))
     body += f"""
 <section class="section light"><div class="wrap">
   <div class="divisions">
@@ -1015,7 +1045,7 @@ def page_area(lang, a):
   <div>
     <span class="kicker">{t('Local coverage', 'Cobertura local')}</span><h2>{c['cov_h']}</h2>
     <p class="lede" style="margin:18px 0 26px">{c['cov_p']}</p>
-    {chips(c['places'])}
+    {place_chips(c['places'], lang, a['key'])}
   </div>
   <div><span class="kicker">{t('Other areas', 'Otras áreas')}</span><ul class="region-list" style="color:var(--ink-text)">{others}</ul></div>
 </div></section>
@@ -1101,7 +1131,7 @@ def page_service(lang, sv):
 </div></section>
 {rental_explainer(lang) if rental else ''}
 <section class="section"><div class="wrap">{features(c['features'])}
-  <div style="margin-top:34px"><span class="kicker">{t('Where we work', 'Dónde trabajamos')}</span><div style="margin-top:14px">{chips(c['places'])}</div></div>
+  <div style="margin-top:34px"><span class="kicker">{t('Where we work', 'Dónde trabajamos')}</span><div style="margin-top:14px">{place_chips(c['places'], lang)}</div></div>
 </div></section>
 {carousel(lang, 'rental' if rental else ('tow' if tow else 'freight'), light=True, **(dict(title=t("Our wrecker unit, up close", "Nuestra grúa de quinta rueda, de cerca"), sub=t("Real photos of the unit we rent. Swipe or use the arrows.", "Fotos reales de la unidad que rentamos. Deslice o use las flechas.")) if rental else dict()))}
 {cta_band(lang, *((t("Need the wrecker unit for a job?", "¿Necesita la grúa de quinta rueda?"), t("With or without operator. One call to check availability.", "Con o sin operador. Una llamada para ver disponibilidad.")) if rental else ()))}
@@ -1184,6 +1214,7 @@ def page_post(lang, p):
     body += f"""
 <section class="section light"><div class="wrap" style="display:grid;grid-template-columns:minmax(0,1fr);gap:60px;max-width:820px">
   <article class="prose post">{p['body'][lang]}</article>
+  {('<div><span class="kicker">FAQ</span><h2 style="margin:10px 0 18px">' + t('Common questions', 'Preguntas frecuentes') + '</h2>' + faq_block(p['faqs'][lang]) + '</div>') if p.get('faqs') else ''}
   <aside><span class="kicker">{t('Keep reading', 'Siga leyendo')}</span><ul class="region-list">{related}</ul></aside>
 </div></section>
 {cta_band(lang)}
@@ -1193,7 +1224,7 @@ def page_post(lang, p):
            "datePublished": p["date"], "dateModified": p["date"], "inLanguage": lang, "mainEntityOfPage": abs_url(url(key, lang)),
            "image": abs_url("/img/%s.jpg" % p.get("img", "wrecker")), "author": {"@type": "Organization", "name": SITE["name"], "url": SITE["domain"] + "/"},
            "publisher": {"@id": ORG_ID}}
-    write(url(key, lang), shell(lang, key, p["seo_title"][lang], p["excerpt"][lang], body, [art, breadcrumb_schema(crumbs)],
+    write(url(key, lang), shell(lang, key, p["seo_title"][lang], p["excerpt"][lang], body, [art, breadcrumb_schema(crumbs)] + ([faq_schema(p["faqs"][lang])] if p.get("faqs") else []),
                                 og_image="/img/%s.jpg" % p.get("img", "wrecker"), og_type="article"))
 
 
@@ -1227,6 +1258,30 @@ def write_sitemap():
         f.write("\n".join(out))
 
 
+def write_llms_txt():
+    """Plain-text summary for AI assistants and answer engines (llmstxt.org format)."""
+    L = ["# %s" % SITE["legal"], "",
+         "> Heavy-duty towing, freight trucking and fifth wheel wrecker rental from Orlando, Florida, since 2004. "
+         "Bilingual (English/Spanish) dispatch.", "",
+         "- Address: %s, %s, %s %s" % (SITE["street"], SITE["city"], SITE["region"], SITE["zip"]),
+         "- Phone: %s" % SITE["phone_display"], "- Email: %s" % SITE["email"], "- USDOT: %s" % SITE["usdot"],
+         "- Regular hours: 8:00 AM-5:00 PM. After 5:00 PM, emergency service by phone, subject to availability (higher rate).",
+         "- Service area: all of Florida, neighboring states and further north.",
+         "- Google Business Profile: %s" % MAPS_URL,
+         "- The rental unit is a portable fifth wheel wrecker (couples to a semi tractor's fifth wheel to lift and tow trucks), "
+         "rented with or without an operator. It is not a construction crane.", "",
+         "## Services"]
+    L += ["- [Heavy-duty towing](%s)" % abs_url(url("towing", "en")), "- [Freight trucking and contract hauling](%s)" % abs_url(url("freight", "en"))]
+    L += ["- [%s](%s)" % (sv["nav"]["en"], abs_url(url("svc-" + sv["key"], "en"))) for sv in SERVICES]
+    L += ["", "## Service areas"] + ["- [%s](%s)" % (a["name"]["en"], abs_url(url("area-" + a["key"], "en"))) for a in AREAS]
+    L += ["", "## Guides"] + ["- [%s](%s)" % (p["title"]["en"], abs_url(url("post-" + p["key"], "en")))
+                              for p in sorted(BLOG_POSTS, key=lambda x: x["date"], reverse=True)]
+    L += ["", "## Español", "- [Inicio](%s)" % abs_url(url("home", "es")), "- [Grúa pesada](%s)" % abs_url(url("towing", "es")),
+          "- [Transporte de carga](%s)" % abs_url(url("freight", "es")), "- [Contacto](%s)" % abs_url(url("contact", "es")), ""]
+    with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(L))
+
+
 def clean():
     """Remove previously generated folders so renamed pages don't linger."""
     for d in ["es", "heavy-towing", "freight-trucking", "service-areas", "contact", "review", "blog"] + [sv["slug"]["en"] for sv in SERVICES]:
@@ -1252,6 +1307,7 @@ def main():
     make_review_qr()
     page_404()
     write_sitemap()
+    write_llms_txt()
     print("Built %d pages." % (len(set(SITEMAP)) * 2 + 1))
 
 

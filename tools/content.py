@@ -152,6 +152,206 @@ AREAS = [
         },
     },
     {
+        "key": "apopka",
+        "hero": "cargo-crate",
+        "slug": {"en": "apopka-fl", "es": "apopka-fl"},
+        "name": {"en": "Apopka & Northwest Orange County", "es": "Apopka y el Noroeste del Condado Orange"},
+        "short": {"en": "Apopka", "es": "Apopka"},
+        "card": {"en": "About 25 miles northwest via SR 429/414. Heavy towing on US-441 and SR 429, and freight for builders and suppliers.",
+                 "es": "A unas 25 millas al noroeste por la SR 429/414. Grúa pesada en la US-441 y la SR 429, y carga para constructoras y proveedores."},
+        "schema_areas": ["Apopka, FL", "Orange County, FL", "Zellwood, FL", "Mount Dora, FL", "Wekiwa Springs, FL"],
+        "content": {
+            "en": {
+                "title": "Heavy Towing & Freight in Apopka, FL | R&J Transport Service Inc.",
+                "desc": "Heavy-duty towing for semis, dump trucks and equipment in Apopka and northwest Orange County, plus construction and local freight. (407) 595-9726.",
+                "kicker": "Apopka, FL · Northwest Orange County",
+                "h1": 'Heavy Towing &amp; Freight in <span class="red-text">Apopka</span>',
+                "lede": "Apopka is about 25 road miles from our yard at 4980 Patch Rd in Orlando. We tow heavy trucks and haul freight across northwest Orange County.",
+                "tow_h": "Heavy towing in Apopka",
+                "tow_p": ["We tow tractor-trailers, box trucks, dump trucks, buses and heavy equipment on US-441 (Orange Blossom Trail), SR 429 (Wekiva Parkway), SR 414, SR 436 and SR 451.",
+                          "Trucks that break down around the nurseries, quarries, job sites and warehouses of the Apopka area can be towed to your shop, a dealer or your terminal. Give dispatch the exact location and where the unit needs to go."],
+                "fr_h": "Construction &amp; local freight",
+                "fr_p": ["Apopka is known for its plant nurseries and keeps growing with new homes and commercial projects. Growers, builders and suppliers need trucks that show up on time.",
+                         "We move building material, equipment and general freight on flatbeds and trailers, locally and to the rest of Florida and the Southeast."],
+                "cov_h": "Apopka, Zellwood &amp; the Wekiva corridor",
+                "cov_p": "Northwest Orange County and the roads that connect it to Orlando, Lake County and Seminole County: US-441, SR 429, SR 414 and SR 436.",
+                "places": ["Apopka", "Zellwood", "Plymouth", "Tangerine", "Wekiwa Springs", "Lockhart", "Mount Dora", "Eustis", "Ocoee", "Altamonte Springs"],
+                "faqs": [("How far is Apopka from your yard?", "About 25 road miles. Our yard is at 4980 Patch Rd in southeast Orlando, with access to SR 417, SR 408 and SR 429."),
+                         ("Do you tow dump trucks and equipment in Apopka?", "Yes. We tow semis, dump trucks, box trucks, buses and heavy equipment in Apopka and northwest Orange County. Regular hours are 8:00 AM–5:00 PM; after 5:00 PM, call (407) 595-9726 to check emergency availability."),
+                         ("Do you deliver freight to job sites in Apopka?", "Yes. We deliver building material, equipment and general freight to job sites and businesses in Apopka and northwest Orange County. Call or request a quote with the pickup, destination and load details.")],
+            },
+            "es": {
+                "title": "Grúa Pesada y Carga en Apopka, FL | R&J Transport Service Inc.",
+                "desc": "Grúa pesada para semis, volteos y equipo en Apopka y el noroeste del condado Orange, y carga para construcción y local. (407) 595-9726.",
+                "kicker": "Apopka, FL · Noroeste del condado Orange",
+                "h1": 'Grúa Pesada y Carga en <span class="red-text">Apopka</span>',
+                "lede": "Apopka está a unas 25 millas por carretera de nuestro patio en 4980 Patch Rd, Orlando. Remolcamos camiones pesados y movemos carga en todo el noroeste del condado Orange.",
+                "tow_h": "Grúa pesada en Apopka",
+                "tow_p": ["Remolcamos tractocamiones, camiones caja, volteos, autobuses y equipo pesado en la US-441 (Orange Blossom Trail), la SR 429 (Wekiva Parkway), la SR 414, la SR 436 y la SR 451.",
+                          "Si un camión se avería cerca de los viveros, canteras, obras y almacenes del área de Apopka, lo llevamos a su taller, al concesionario o a su terminal. Dele al despacho la ubicación exacta y el destino."],
+                "fr_h": "Carga para construcción y local",
+                "fr_p": ["Apopka es conocida por sus viveros de plantas y sigue creciendo con casas y proyectos comerciales nuevos. Productores, constructoras y proveedores necesitan camiones que lleguen a tiempo.",
+                         "Movemos material de construcción, equipo y carga general en plataformas y tráileres, dentro del área y hacia el resto de Florida y el Sureste."],
+                "cov_h": "Apopka, Zellwood y el corredor Wekiva",
+                "cov_p": "El noroeste del condado Orange y las vías que lo conectan con Orlando, el condado Lake y el condado Seminole: US-441, SR 429, SR 414 y SR 436.",
+                "places": ["Apopka", "Zellwood", "Plymouth", "Tangerine", "Wekiwa Springs", "Lockhart", "Mount Dora", "Eustis", "Ocoee", "Altamonte Springs"],
+                "faqs": [("¿Qué tan lejos está Apopka de su patio?", "Unas 25 millas por carretera. Nuestro patio está en 4980 Patch Rd, en el sureste de Orlando, con acceso a la SR 417, la SR 408 y la SR 429."),
+                         ("¿Remolcan volteos y equipo en Apopka?", "Sí. Remolcamos semis, volteos, camiones caja, autobuses y equipo pesado en Apopka y el noroeste del condado Orange. Horario regular: 8:00 a. m.–5:00 p. m.; después de las 5:00 p. m., llame al (407) 595-9726 para confirmar disponibilidad de emergencia."),
+                         ("¿Entregan carga en obras de Apopka?", "Sí. Entregamos material de construcción, equipo y carga general en obras y negocios de Apopka y el noroeste del condado Orange. Llame o pida una cotización con el origen, el destino y los datos de la carga.")],
+            },
+        },
+    },
+    {
+        "key": "winter-garden",
+        "hero": "fleet-kenworth",
+        "slug": {"en": "winter-garden-ocoee-fl", "es": "winter-garden-ocoee-fl"},
+        "name": {"en": "Winter Garden, Ocoee & West Orange", "es": "Winter Garden, Ocoee y el Oeste de Orange"},
+        "short": {"en": "Winter Garden", "es": "Winter Garden"},
+        "card": {"en": "About 25 miles west via SR 408. Heavy towing on the Turnpike, SR 429 and SR 50, and freight for West Orange distributors.",
+                 "es": "A unas 25 millas al oeste por la SR 408. Grúa pesada en el Turnpike, la SR 429 y la SR 50, y carga para distribuidores del oeste de Orange."},
+        "schema_areas": ["Winter Garden, FL", "Ocoee, FL", "Windermere, FL", "Horizon West, FL", "Clermont, FL", "Orange County, FL"],
+        "content": {
+            "en": {
+                "title": "Heavy Towing in Winter Garden & Ocoee, FL | R&J Transport Service Inc.",
+                "desc": "Heavy-duty towing and freight trucking in Winter Garden, Ocoee, Windermere and West Orange County. Semis, buses, equipment. Call (407) 595-9726.",
+                "kicker": "Winter Garden &amp; Ocoee, FL · West Orange County",
+                "h1": 'Heavy Towing in <span class="red-text">Winter Garden</span> &amp; Ocoee',
+                "lede": "Winter Garden and Ocoee are about 25 road miles west of our Orlando yard by SR 408. We tow heavy trucks and run freight across West Orange County.",
+                "tow_h": "Semi truck &amp; heavy towing in West Orange",
+                "tow_p": ["We tow tractor-trailers, box trucks, buses, dump trucks and heavy equipment on the Florida Turnpike, SR 429 (Western Beltway), SR 408, SR 50 and SR 545.",
+                          "The Turnpike and SR 429 interchanges in Ocoee and Winter Garden carry heavy truck traffic every day. If a unit breaks down there, give dispatch the mile marker or exit, the direction of travel and where the truck needs to go."],
+                "fr_h": "Freight for a growing West Orange",
+                "fr_p": ["Horizon West, Winter Garden and Ocoee are some of the fastest-growing parts of Central Florida, with new warehouses, stores and construction sites that need regular deliveries.",
+                         "We run local freight and recurring lanes between West Orange, Orlando and the rest of Florida, with one dispatcher as your point of contact."],
+                "cov_h": "Winter Garden, Ocoee, Windermere &amp; Clermont",
+                "cov_p": "West Orange County and the roads that connect it to Orlando and Lake County: the Turnpike, SR 429, SR 408, SR 50 and US-27 toward Clermont.",
+                "places": ["Winter Garden", "Ocoee", "Windermere", "Horizon West", "Oakland", "Gotha", "Clermont", "Minneola", "Groveland", "Apopka"],
+                "faqs": [("How far are Winter Garden and Ocoee from your yard?", "About 25 road miles west of our yard at 4980 Patch Rd, Orlando, mostly by SR 408."),
+                         ("Do you tow semis on the Turnpike near Ocoee?", "Yes. We tow semis, buses and heavy equipment on the Florida Turnpike, SR 429 and SR 50 in West Orange County. Regular hours are 8:00 AM–5:00 PM; after 5:00 PM, call (407) 595-9726 to check emergency availability."),
+                         ("Do you deliver to construction sites in Horizon West?", "Yes. We deliver building material and freight to job sites in Horizon West, Winter Garden and the rest of West Orange County.")],
+            },
+            "es": {
+                "title": "Grúa Pesada en Winter Garden y Ocoee, FL | R&J Transport Service Inc.",
+                "desc": "Grúa pesada y transporte de carga en Winter Garden, Ocoee, Windermere y el oeste del condado Orange. Semis, autobuses, equipo. (407) 595-9726.",
+                "kicker": "Winter Garden y Ocoee, FL · Oeste del condado Orange",
+                "h1": 'Grúa Pesada en <span class="red-text">Winter Garden</span> y Ocoee',
+                "lede": "Winter Garden y Ocoee están a unas 25 millas al oeste de nuestro patio en Orlando por la SR 408. Remolcamos camiones pesados y movemos carga en todo el oeste del condado Orange.",
+                "tow_h": "Grúa para semis y camiones pesados en el oeste de Orange",
+                "tow_p": ["Remolcamos tractocamiones, camiones caja, autobuses, volteos y equipo pesado en el Florida Turnpike, la SR 429 (Western Beltway), la SR 408, la SR 50 y la SR 545.",
+                          "Las salidas del Turnpike y la SR 429 en Ocoee y Winter Garden tienen mucho tráfico de camiones todos los días. Si una unidad se avería ahí, dele al despacho la milla o la salida, la dirección y el destino del camión."],
+                "fr_h": "Carga para un oeste de Orange que crece",
+                "fr_p": ["Horizon West, Winter Garden y Ocoee son de las zonas que más crecen en Florida Central, con almacenes, tiendas y obras nuevas que necesitan entregas regulares.",
+                         "Hacemos carga local y rutas recurrentes entre el oeste de Orange, Orlando y el resto de Florida, con un solo despachador como su contacto."],
+                "cov_h": "Winter Garden, Ocoee, Windermere y Clermont",
+                "cov_p": "El oeste del condado Orange y las vías que lo conectan con Orlando y el condado Lake: el Turnpike, la SR 429, la SR 408, la SR 50 y la US-27 hacia Clermont.",
+                "places": ["Winter Garden", "Ocoee", "Windermere", "Horizon West", "Oakland", "Gotha", "Clermont", "Minneola", "Groveland", "Apopka"],
+                "faqs": [("¿Qué tan lejos están Winter Garden y Ocoee de su patio?", "Unas 25 millas por carretera al oeste de nuestro patio en 4980 Patch Rd, Orlando, casi todo por la SR 408."),
+                         ("¿Remolcan semis en el Turnpike cerca de Ocoee?", "Sí. Remolcamos semis, autobuses y equipo pesado en el Florida Turnpike, la SR 429 y la SR 50 en el oeste del condado Orange. Horario regular: 8:00 a. m.–5:00 p. m.; después de las 5:00 p. m., llame al (407) 595-9726 para confirmar disponibilidad de emergencia."),
+                         ("¿Entregan en obras de Horizon West?", "Sí. Entregamos material de construcción y carga en obras de Horizon West, Winter Garden y el resto del oeste del condado Orange.")],
+            },
+        },
+    },
+    {
+        "key": "lakeland",
+        "hero": "cargo-flatbed",
+        "slug": {"en": "lakeland-fl", "es": "lakeland-fl"},
+        "name": {"en": "Lakeland & Polk County", "es": "Lakeland y el Condado Polk"},
+        "short": {"en": "Lakeland", "es": "Lakeland"},
+        "card": {"en": "About 65 miles west on I-4. Freight for the Polk County distribution corridor and heavy towing along I-4 between Orlando and Tampa.",
+                 "es": "A unas 65 millas al oeste por la I-4. Carga para el corredor de distribución del condado Polk y grúa pesada en la I-4 entre Orlando y Tampa."},
+        "schema_areas": ["Lakeland, FL", "Polk County, FL", "Winter Haven, FL", "Auburndale, FL", "Haines City, FL", "Davenport, FL", "Bartow, FL"],
+        "content": {
+            "en": {
+                "title": "Freight & Heavy Towing in Lakeland, FL | R&J Transport Service Inc.",
+                "desc": "Freight trucking and heavy-duty towing in Lakeland, Winter Haven and Polk County along the I-4 corridor. Orlando carrier since 2004. (407) 595-9726.",
+                "kicker": "Lakeland, FL · Polk County",
+                "h1": 'Freight &amp; Heavy Towing in <span class="red-text">Lakeland</span>',
+                "lede": "Lakeland sits on I-4 about 65 miles west of our Orlando yard, halfway to Tampa. Polk County is one of the busiest distribution areas in Florida, and our trucks run it every week.",
+                "tow_h": "Heavy towing on I-4 &amp; in Polk County",
+                "tow_p": ["We tow tractor-trailers, box trucks, buses and heavy equipment on I-4 from Champions Gate and Davenport to Lakeland, on the Polk Parkway (SR 570), US-27 and US-98.",
+                          "For long tows we can take a disabled unit back to your home shop in Orlando, Tampa or anywhere in Florida. Call dispatch with the mile marker, direction and destination so we can give you an honest timeline."],
+                "fr_h": "Freight for the I-4 distribution corridor",
+                "fr_p": ["Large distribution centers, manufacturers and suppliers in Lakeland, Auburndale and Winter Haven ship across the state every day. We run local moves, regional freight and recurring lanes between Polk County, Orlando, Tampa and the rest of the Southeast.",
+                         "Companies with steady volume can set up a dedicated schedule with the same dispatcher every time."],
+                "cov_h": "Lakeland, Winter Haven &amp; the I-4 corridor",
+                "cov_p": "Polk County and I-4 between Orlando and Tampa, including Davenport, Haines City, Auburndale, Winter Haven, Bartow and Plant City.",
+                "places": ["Lakeland", "Winter Haven", "Auburndale", "Haines City", "Davenport", "Champions Gate", "Bartow", "Lake Wales", "Mulberry", "Plant City", "Tampa"],
+                "faqs": [("How far is Lakeland from your yard?", "About 65 road miles west on I-4 from our yard at 4980 Patch Rd, Orlando."),
+                         ("Do you run freight lanes out of Lakeland and Polk County?", "Yes. We run local freight and recurring lanes between Polk County, Orlando, Tampa, the rest of Florida and the Southeast."),
+                         ("Do you tow heavy trucks on I-4 near Lakeland?", "Yes, including long tows back to your shop or terminal. Regular hours are 8:00 AM–5:00 PM; after 5:00 PM, call (407) 595-9726 to check emergency availability.")],
+            },
+            "es": {
+                "title": "Carga y Grúa Pesada en Lakeland, FL | R&J Transport Service Inc.",
+                "desc": "Transporte de carga y grúa pesada en Lakeland, Winter Haven y el condado Polk, en el corredor de la I-4. Desde Orlando desde 2004. (407) 595-9726.",
+                "kicker": "Lakeland, FL · Condado Polk",
+                "h1": 'Carga y Grúa Pesada en <span class="red-text">Lakeland</span>',
+                "lede": "Lakeland está en la I-4, a unas 65 millas al oeste de nuestro patio en Orlando, a mitad de camino hacia Tampa. El condado Polk es una de las zonas de distribución más activas de Florida, y nuestros camiones la recorren cada semana.",
+                "tow_h": "Grúa pesada en la I-4 y el condado Polk",
+                "tow_p": ["Remolcamos tractocamiones, camiones caja, autobuses y equipo pesado en la I-4 desde Champions Gate y Davenport hasta Lakeland, en la Polk Parkway (SR 570), la US-27 y la US-98.",
+                          "En remolques largos podemos llevar la unidad averiada a su taller en Orlando, Tampa o cualquier parte de Florida. Llame al despacho con la milla, la dirección y el destino para darle un tiempo honesto."],
+                "fr_h": "Carga para el corredor de distribución de la I-4",
+                "fr_p": ["Grandes centros de distribución, fabricantes y proveedores de Lakeland, Auburndale y Winter Haven envían carga a todo el estado cada día. Hacemos movimientos locales, carga regional y rutas recurrentes entre el condado Polk, Orlando, Tampa y el resto del Sureste.",
+                         "Las empresas con volumen constante pueden armar un horario dedicado con el mismo despachador siempre."],
+                "cov_h": "Lakeland, Winter Haven y el corredor de la I-4",
+                "cov_p": "El condado Polk y la I-4 entre Orlando y Tampa, incluidos Davenport, Haines City, Auburndale, Winter Haven, Bartow y Plant City.",
+                "places": ["Lakeland", "Winter Haven", "Auburndale", "Haines City", "Davenport", "Champions Gate", "Bartow", "Lake Wales", "Mulberry", "Plant City", "Tampa"],
+                "faqs": [("¿Qué tan lejos está Lakeland de su patio?", "Unas 65 millas por carretera al oeste por la I-4 desde nuestro patio en 4980 Patch Rd, Orlando."),
+                         ("¿Tienen rutas de carga desde Lakeland y el condado Polk?", "Sí. Hacemos carga local y rutas recurrentes entre el condado Polk, Orlando, Tampa, el resto de Florida y el Sureste."),
+                         ("¿Remolcan camiones pesados en la I-4 cerca de Lakeland?", "Sí, incluidos remolques largos hasta su taller o terminal. Horario regular: 8:00 a. m.–5:00 p. m.; después de las 5:00 p. m., llame al (407) 595-9726 para confirmar disponibilidad de emergencia.")],
+            },
+        },
+    },
+    {
+        "key": "daytona",
+        "hero": "wrecker",
+        "slug": {"en": "daytona-beach-fl", "es": "daytona-beach-fl"},
+        "name": {"en": "Daytona Beach & Volusia County", "es": "Daytona Beach y el Condado Volusia"},
+        "short": {"en": "Daytona Beach", "es": "Daytona Beach"},
+        "card": {"en": "About 65 miles northeast where I-4 meets I-95. Heavy towing and freight for DeLand, Deltona, Daytona and the coast.",
+                 "es": "A unas 65 millas al noreste, donde la I-4 se une con la I-95. Grúa pesada y carga para DeLand, Deltona, Daytona y la costa."},
+        "schema_areas": ["Daytona Beach, FL", "Volusia County, FL", "DeLand, FL", "Deltona, FL", "Ormond Beach, FL", "Port Orange, FL", "New Smyrna Beach, FL"],
+        "content": {
+            "en": {
+                "title": "Heavy Towing & Freight in Daytona Beach, FL | R&J Transport Service Inc.",
+                "desc": "Heavy-duty towing and freight trucking in Daytona Beach, DeLand, Deltona and Volusia County, on I-4 and I-95. Orlando carrier since 2004. (407) 595-9726.",
+                "kicker": "Daytona Beach, FL · Volusia County",
+                "h1": 'Heavy Towing &amp; Freight in <span class="red-text">Daytona Beach</span>',
+                "lede": "Daytona Beach is about 65 road miles northeast of our Orlando yard, where I-4 meets I-95. We tow heavy trucks and run freight across Volusia County.",
+                "tow_h": "Heavy towing on I-4, I-95 &amp; in Volusia County",
+                "tow_p": ["We tow tractor-trailers, box trucks, buses and heavy equipment on I-4 from Deltona to Daytona, on I-95, US-92, US-1 and SR 44.",
+                          "A disabled unit in Volusia County can be towed to a local shop or back to your terminal in Orlando, Jacksonville or anywhere in Florida. Give dispatch the mile marker, direction and destination."],
+                "fr_h": "Freight to and from the coast",
+                "fr_p": ["Volusia County businesses ship along I-95 to Jacksonville and South Florida, and along I-4 to Orlando and Tampa. We run local freight and recurring lanes on both corridors.",
+                         "Builders, distributors and manufacturers with steady volume can set up a dedicated schedule with one dispatcher."],
+                "cov_h": "Daytona, DeLand, Deltona &amp; the coast",
+                "cov_p": "Volusia County and the I-4 and I-95 corridors, from DeBary and Deltona to Ormond Beach, Port Orange and New Smyrna Beach.",
+                "places": ["Daytona Beach", "DeLand", "Deltona", "DeBary", "Orange City", "Ormond Beach", "Port Orange", "New Smyrna Beach", "Edgewater", "Sanford"],
+                "faqs": [("How far is Daytona Beach from your yard?", "About 65 road miles northeast of our yard at 4980 Patch Rd, Orlando, by SR 417 and I-4."),
+                         ("Do you tow semis on I-95 near Daytona?", "Yes. We tow semis, buses and heavy equipment on I-95, I-4 and the main roads of Volusia County. Regular hours are 8:00 AM–5:00 PM; after 5:00 PM, call (407) 595-9726 to check emergency availability."),
+                         ("Do you run freight between Daytona and Orlando?", "Yes. We handle local moves and recurring freight lanes between Volusia County, Orlando and the rest of Florida.")],
+            },
+            "es": {
+                "title": "Grúa Pesada y Carga en Daytona Beach, FL | R&J Transport Service Inc.",
+                "desc": "Grúa pesada y transporte de carga en Daytona Beach, DeLand, Deltona y el condado Volusia, en la I-4 y la I-95. Desde Orlando desde 2004. (407) 595-9726.",
+                "kicker": "Daytona Beach, FL · Condado Volusia",
+                "h1": 'Grúa Pesada y Carga en <span class="red-text">Daytona Beach</span>',
+                "lede": "Daytona Beach está a unas 65 millas por carretera al noreste de nuestro patio en Orlando, donde la I-4 se une con la I-95. Remolcamos camiones pesados y movemos carga en todo el condado Volusia.",
+                "tow_h": "Grúa pesada en la I-4, la I-95 y el condado Volusia",
+                "tow_p": ["Remolcamos tractocamiones, camiones caja, autobuses y equipo pesado en la I-4 desde Deltona hasta Daytona, en la I-95, la US-92, la US-1 y la SR 44.",
+                          "Una unidad averiada en el condado Volusia se puede llevar a un taller local o de vuelta a su terminal en Orlando, Jacksonville o cualquier parte de Florida. Dele al despacho la milla, la dirección y el destino."],
+                "fr_h": "Carga hacia y desde la costa",
+                "fr_p": ["Las empresas del condado Volusia envían carga por la I-95 hacia Jacksonville y el sur de Florida, y por la I-4 hacia Orlando y Tampa. Hacemos carga local y rutas recurrentes en ambos corredores.",
+                         "Constructoras, distribuidores y fabricantes con volumen constante pueden armar un horario dedicado con un solo despachador."],
+                "cov_h": "Daytona, DeLand, Deltona y la costa",
+                "cov_p": "El condado Volusia y los corredores de la I-4 y la I-95, desde DeBary y Deltona hasta Ormond Beach, Port Orange y New Smyrna Beach.",
+                "places": ["Daytona Beach", "DeLand", "Deltona", "DeBary", "Orange City", "Ormond Beach", "Port Orange", "New Smyrna Beach", "Edgewater", "Sanford"],
+                "faqs": [("¿Qué tan lejos está Daytona Beach de su patio?", "Unas 65 millas por carretera al noreste de nuestro patio en 4980 Patch Rd, Orlando, por la SR 417 y la I-4."),
+                         ("¿Remolcan semis en la I-95 cerca de Daytona?", "Sí. Remolcamos semis, autobuses y equipo pesado en la I-95, la I-4 y las vías principales del condado Volusia. Horario regular: 8:00 a. m.–5:00 p. m.; después de las 5:00 p. m., llame al (407) 595-9726 para confirmar disponibilidad de emergencia."),
+                         ("¿Mueven carga entre Daytona y Orlando?", "Sí. Hacemos movimientos locales y rutas de carga recurrentes entre el condado Volusia, Orlando y el resto de Florida.")],
+            },
+        },
+    },
+    {
         "key": "tampa",
         "slug": {"en": "tampa-fl", "es": "tampa-fl"},
         "name": {"en": "Tampa Bay", "es": "Tampa Bay"},
@@ -353,6 +553,134 @@ AREAS = [
 # Blog posts (HTML bodies). Keep facts general and accurate; no invented stats.
 # ---------------------------------------------------------------------------
 BLOG_POSTS = [
+    {
+        "key": "towing-cost",
+        "date": "2026-12-12",
+        "img": "wrecker",
+        "mode": "tow",
+        "slug": {"en": "heavy-towing-cost-orlando", "es": "cuanto-cuesta-grua-pesada-orlando"},
+        "category": {"en": "Heavy towing", "es": "Grúa pesada"},
+        "title": {"en": "What Affects the Cost of Heavy-Duty Towing in Orlando?",
+                  "es": "¿De qué depende el precio de una grúa pesada en Orlando?"},
+        "seo_title": {"en": "Heavy Towing Cost in Orlando: Price Factors | R&J Transport Service Inc.",
+                      "es": "Cuánto Cuesta una Grúa Pesada en Orlando | R&J Transport Service Inc."},
+        "excerpt": {"en": "Why two semi truck tows can cost very different amounts: the seven factors that shape a heavy towing quote, and how to get an accurate one fast.",
+                    "es": "Por qué dos remolques de semi pueden costar muy distinto: los siete factores que definen una cotización de grúa pesada y cómo obtener una precisa rápido."},
+        "faqs": {
+            "en": [("How much does it cost to tow a semi truck in Orlando?", "It depends on the truck, the distance, whether it is a simple tow or a recovery, and the time of day. Call (407) 595-9726 with the details and dispatch will give you an estimate. The price is confirmed once the job is evaluated."),
+                   ("Is towing more expensive after hours?", "Yes. Regular hours are 8:00 AM–5:00 PM. After 5:00 PM, emergency service depends on availability and the rate is higher."),
+                   ("Does a loaded trailer cost more to tow?", "Usually, yes. A loaded trailer is heavier and may need different equipment or extra steps, which affects the price.")],
+            "es": [("¿Cuánto cuesta remolcar un camión semi en Orlando?", "Depende del camión, la distancia, si es un remolque sencillo o un rescate, y la hora. Llame al (407) 595-9726 con los datos y el despacho le dará un estimado. El precio se confirma al evaluar el trabajo."),
+                   ("¿La grúa es más cara fuera de horario?", "Sí. El horario regular es de 8:00 a. m. a 5:00 p. m. Después de las 5:00 p. m., el servicio de emergencia depende de la disponibilidad y la tarifa es más alta."),
+                   ("¿Cuesta más remolcar un tráiler cargado?", "Por lo general, sí. Un tráiler cargado pesa más y puede necesitar otro equipo o pasos adicionales, y eso cambia el precio.")],
+        },
+        "body": {
+            "en": """
+<p>"How much for a tow?" is the first question every fleet manager and owner-operator asks. With heavy trucks, the honest answer is: it depends on the job. Here are the factors that move the price, so you know what to tell dispatch and what to expect.</p>
+<h3>1. The size and weight of the vehicle</h3>
+<p>A box truck, a bus, a tractor alone and a tractor-trailer all need different equipment. The heavier the unit, the bigger the wrecker and the more work involved.</p>
+<h3>2. Simple tow or recovery</h3>
+<p>A truck that won't start on a flat shoulder is a tow. A truck in a ditch, on its side or stuck in soft ground is a <strong>recovery</strong>, which takes more time, more equipment and sometimes more than one truck. This is the biggest difference in price.</p>
+<h3>3. Loaded or empty</h3>
+<p>A loaded trailer is heavier, and some loads have to be secured or transferred before the unit can move. Tell dispatch what is in the trailer and roughly how much it weighs.</p>
+<h3>4. Distance</h3>
+<p>A tow from I-4 to a shop in Orlando is not the same as a long-distance tow back to your terminal in Jacksonville or Georgia. Have the exact destination ready.</p>
+<h3>5. Time of day</h3>
+<p>Our regular hours are 8:00 AM–5:00 PM. After 5:00 PM, emergency service depends on availability and the rate is higher.</p>
+<h3>6. Location and access</h3>
+<p>Busy interstates, tight loading docks, job sites and soft shoulders can require extra setup, traffic control or special rigging.</p>
+<h3>7. Waiting time and extra stops</h3>
+<p>Waiting for a police report, a load transfer or a gate to open adds time to the job.</p>
+<h3>How to get an accurate estimate fast</h3>
+<ul><li>Exact location: highway, mile marker or exit, and direction of travel</li><li>Type of truck and whether the trailer is attached and loaded</li><li>What happened: breakdown, flat, accident, stuck off the road</li><li>Where the truck needs to go</li><li>Photos, if it is safe to take them</li></ul>
+<p>With those details, dispatch can give you a realistic estimate on the phone. The final price is confirmed once the job is evaluated.</p>
+<p>R&amp;J Transport Service Inc. has done <a href="/heavy-towing/">heavy-duty towing in Orlando</a> since 2004, including <a href="/roadside-towing-orlando/">roadside towing on I-4 and the Turnpike</a>. If you only need to move a truck that won't start, our <a href="/portable-crane-rental-orlando/">fifth wheel wrecker rental</a> can be a lower-cost option. Call <a href="tel:+14075959726">(407) 595-9726</a>.</p>
+""",
+            "es": """
+<p>"¿Cuánto cuesta la grúa?" es lo primero que pregunta cualquier gerente de flota o camionero dueño-operador. Con camiones pesados, la respuesta honesta es: depende del trabajo. Estos son los factores que cambian el precio, para que sepa qué decirle al despacho y qué esperar.</p>
+<h3>1. El tamaño y el peso del vehículo</h3>
+<p>Un camión caja, un autobús, un tractocamión solo y un tractocamión con tráiler necesitan equipo distinto. Mientras más pesada la unidad, más grande la grúa y más trabajo.</p>
+<h3>2. Remolque sencillo o rescate</h3>
+<p>Un camión que no arranca en un acotamiento plano es un remolque. Un camión en una zanja, volcado o atascado en tierra blanda es un <strong>rescate</strong>, que lleva más tiempo, más equipo y a veces más de una grúa. Esta es la mayor diferencia de precio.</p>
+<h3>3. Cargado o vacío</h3>
+<p>Un tráiler cargado pesa más, y algunas cargas hay que asegurarlas o pasarlas a otro tráiler antes de mover la unidad. Dígale al despacho qué lleva el tráiler y cuánto pesa más o menos.</p>
+<h3>4. La distancia</h3>
+<p>Un remolque desde la I-4 a un taller en Orlando no es igual que uno de larga distancia hasta su terminal en Jacksonville o Georgia. Tenga el destino exacto a mano.</p>
+<h3>5. La hora</h3>
+<p>Nuestro horario regular es de 8:00 a. m. a 5:00 p. m. Después de las 5:00 p. m., el servicio de emergencia depende de la disponibilidad y la tarifa es más alta.</p>
+<h3>6. El lugar y el acceso</h3>
+<p>Autopistas con mucho tráfico, muelles de carga estrechos, obras y acotamientos blandos pueden requerir preparación extra, control de tráfico o aparejos especiales.</p>
+<h3>7. Tiempo de espera y paradas extra</h3>
+<p>Esperar un reporte de la policía, un trasbordo de carga o que abran un portón suma tiempo al trabajo.</p>
+<h3>Cómo obtener un estimado preciso rápido</h3>
+<ul><li>Ubicación exacta: autopista, milla o salida, y dirección</li><li>Tipo de camión y si el tráiler está enganchado y cargado</li><li>Qué pasó: avería, llanta, accidente, atascado fuera de la vía</li><li>A dónde hay que llevar el camión</li><li>Fotos, si es seguro tomarlas</li></ul>
+<p>Con esos datos, el despacho le puede dar un estimado realista por teléfono. El precio final se confirma al evaluar el trabajo.</p>
+<p>R&amp;J Transport Service Inc. ofrece <a href="/es/grua-pesada/">servicio de grúa pesada en Orlando</a> desde 2004, incluido el <a href="/es/servicio-de-grua-en-carretera-orlando/">servicio de grúa en carretera en la I-4 y el Turnpike</a>. Si solo necesita mover un camión que no arranca, la <a href="/es/renta-de-grua-orlando/">renta de grúa de quinta rueda</a> puede salir más económica. Llame al <a href="tel:+14075959726">(407) 595-9726</a>.</p>
+""",
+        },
+    },
+    {
+        "key": "choose-carrier",
+        "date": "2026-12-12",
+        "img": "cargo-flatbed",
+        "mode": "freight",
+        "slug": {"en": "how-to-choose-freight-trucking-company-orlando", "es": "como-elegir-empresa-de-transporte-de-carga-orlando"},
+        "category": {"en": "Freight", "es": "Carga"},
+        "title": {"en": "How to Choose a Freight Trucking Company in Orlando: 7 Checks",
+                  "es": "Cómo elegir una empresa de transporte de carga en Orlando: 7 puntos"},
+        "seo_title": {"en": "Choosing a Freight Trucking Company in Orlando | R&J Transport Service Inc.",
+                      "es": "Elegir Empresa de Carga en Orlando: 7 Puntos | R&J Transport Service Inc."},
+        "excerpt": {"en": "Before you hand a load to a trucking company, check these seven things: USDOT number, authority, insurance, own trucks or broker, equipment, dispatch and history.",
+                    "es": "Antes de entregarle una carga a una empresa de camiones, revise estos siete puntos: número USDOT, autoridad, seguro, camiones propios o bróker, equipo, despacho y trayectoria."},
+        "faqs": {
+            "en": [("How do I check a trucking company's USDOT number?", "Search the number or the company name on the FMCSA SAFER website (safer.fmcsa.dot.gov). It shows whether the company is active, its address and its safety record. R&J Transport Service Inc. is USDOT 1328058."),
+                   ("What is the difference between a carrier and a broker?", "A carrier owns and runs the trucks that move your freight. A broker arranges the load and hands it to a carrier. With an asset-based carrier, the company you call is the one hauling your load."),
+                   ("Do you run dedicated lanes out of Orlando?", "Yes. We run local freight, regional lanes and recurring contract routes from Orlando across Florida, the Southeast and further north.")],
+            "es": [("¿Cómo reviso el número USDOT de una empresa de camiones?", "Busque el número o el nombre de la empresa en el sitio SAFER de la FMCSA (safer.fmcsa.dot.gov). Ahí aparece si la empresa está activa, su dirección y su historial de seguridad. R&J Transport Service Inc. tiene el USDOT 1328058."),
+                   ("¿Qué diferencia hay entre un transportista y un bróker?", "El transportista tiene y opera los camiones que mueven su carga. El bróker consigue la carga y se la pasa a un transportista. Con un transportista con equipo propio, la empresa que usted llama es la que lleva su carga."),
+                   ("¿Tienen rutas dedicadas desde Orlando?", "Sí. Hacemos carga local, rutas regionales y rutas recurrentes por contrato desde Orlando a toda Florida, el Sureste y más al norte.")],
+        },
+        "body": {
+            "en": """
+<p>Picking the wrong trucking company costs more than money: missed deliveries, damaged freight and angry customers. Whether you ship one load a month or set up a recurring contract, these seven checks help you find a carrier in Orlando you can rely on.</p>
+<h3>1. A USDOT number you can verify</h3>
+<p>Every interstate carrier must have a USDOT number. Look it up on the FMCSA SAFER website and confirm the company is active, the name matches and the address is real. Ours is USDOT 1328058.</p>
+<h3>2. The right operating authority</h3>
+<p>To haul freight for hire across state lines, a carrier needs operating authority from the FMCSA. Ask for it, especially if your freight leaves Florida.</p>
+<h3>3. Insurance, in writing</h3>
+<p>Ask for a certificate of insurance that shows liability and cargo coverage, and check that the dates are current.</p>
+<h3>4. Their own trucks, or a broker?</h3>
+<p>Brokers have their place, but with an <strong>asset-based carrier</strong> the company you call is the company moving your load. That means one point of contact and fewer surprises.</p>
+<h3>5. Equipment that fits your freight</h3>
+<p>Flatbeds for building material, machinery and sheds; vans for palletized goods; the right trailer for tall or oversized loads. Ask what they run and see photos of their trucks.</p>
+<h3>6. A dispatcher who answers</h3>
+<p>Call during business hours. Do you reach a person who knows the trucks and can give you a real pickup time? For recurring lanes, ask if you will work with the same dispatcher every time.</p>
+<h3>7. Time in business and a local yard</h3>
+<p>A company that has worked from the same city for years, with a yard you can visit, has a reputation to protect. Look for real reviews on its Google profile.</p>
+<h3>Ready to compare?</h3>
+<p>R&amp;J Transport Service Inc. has run <a href="/freight-trucking-orlando/">freight trucking out of Orlando</a> since 2004, from our yard at 4980 Patch Rd. We handle local deliveries, <a href="/freight-trucking/">dedicated lanes and contract hauling</a>, and <a href="/service-areas/">routes across Florida and the Southeast</a>. Request a quote below or call <a href="tel:+14075959726">(407) 595-9726</a>.</p>
+""",
+            "es": """
+<p>Elegir mal una empresa de camiones cuesta más que dinero: entregas perdidas, carga dañada y clientes molestos. Ya sea que envíe una carga al mes o arme un contrato recurrente, estos siete puntos le ayudan a encontrar en Orlando un transportista confiable.</p>
+<h3>1. Un número USDOT que pueda verificar</h3>
+<p>Todo transportista interestatal debe tener número USDOT. Búsquelo en el sitio SAFER de la FMCSA y confirme que la empresa está activa, que el nombre coincide y que la dirección es real. El nuestro es el USDOT 1328058.</p>
+<h3>2. La autoridad de operación correcta</h3>
+<p>Para mover carga de terceros entre estados, el transportista necesita autoridad de operación de la FMCSA. Pídala, sobre todo si su carga sale de Florida.</p>
+<h3>3. Seguro, por escrito</h3>
+<p>Pida un certificado de seguro que muestre la cobertura de responsabilidad y de carga, y revise que las fechas estén vigentes.</p>
+<h3>4. ¿Camiones propios o bróker?</h3>
+<p>Los brókers tienen su lugar, pero con un <strong>transportista con equipo propio</strong> la empresa que usted llama es la que mueve su carga. Eso significa un solo contacto y menos sorpresas.</p>
+<h3>5. Equipo adecuado para su carga</h3>
+<p>Plataformas para material de construcción, maquinaria y casetas; cajas secas para mercancía en paletas; el tráiler correcto para cargas altas o sobredimensionadas. Pregunte qué equipo tienen y pida fotos de sus camiones.</p>
+<h3>6. Un despachador que conteste</h3>
+<p>Llame en horario de oficina. ¿Le contesta una persona que conoce los camiones y le da una hora de recogida real? Para rutas recurrentes, pregunte si trabajará siempre con el mismo despachador.</p>
+<h3>7. Años en el negocio y un patio local</h3>
+<p>Una empresa que lleva años trabajando desde la misma ciudad, con un patio que usted puede visitar, tiene una reputación que cuidar. Busque reseñas reales en su perfil de Google.</p>
+<h3>¿Listo para comparar?</h3>
+<p>R&amp;J Transport Service Inc. ofrece <a href="/es/servicio-de-carga-orlando/">servicio de carga en Orlando</a> desde 2004, desde nuestro patio en 4980 Patch Rd. Hacemos entregas locales, <a href="/es/transporte-de-carga/">rutas dedicadas y carga por contrato</a>, y <a href="/es/areas-de-servicio/">rutas en toda Florida y el Sureste</a>. Pida su cotización abajo o llame al <a href="tel:+14075959726">(407) 595-9726</a>.</p>
+""",
+        },
+    },
     {
         "key": "fifth-wheel",
         "date": "2026-12-05",
